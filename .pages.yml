@@ -1,0 +1,140 @@
+media:
+  - name: anexos
+    label: Anexos e Desenhos Técnicos (PDF / DWG)
+    input: anexos
+    output: anexos
+    extensions: [pdf, dwg, dxf, zip, png, jpg, jpeg]
+
+content:
+  - name: rider
+    label: Rider Técnico — Conteúdos e Tabelas
+    path: dados.json
+    type: file
+    fields:
+      - name: meta
+        label: Informação Geral e Rodapé
+        type: object
+        fields:
+          - name: lastUpdated
+            label: Data de Atualização (texto de reserva)
+            type: string
+          - name: footerDisclaimerPt
+            label: Nota Legal do Rodapé (PT)
+            type: text
+          - name: footerDisclaimerEn
+            label: Nota Legal do Rodapé (EN)
+            type: text
+
+      - name: heroIntro
+        label: Texto de Abertura do Rider
+        type: object
+        fields:
+          - name: pt
+            label: Introdução (PT)
+            type: text
+          - name: en
+            label: Introdução (EN)
+            type: text
+
+      - name: chapters
+        label: Secções do Rider
+        type: list
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.titleLabel}"
+        fields:
+          - name: titleLabel
+            label: Secção
+            type: string
+          - name: blocks
+            label: Blocos de Conteúdo e Tabelas
+            type: list
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.blockLabel}"
+            fields:
+              - name: blockLabel
+                label: Identificação do Bloco
+                type: string
+              - name: pt
+                label: Texto (PT)
+                type: text
+              - name: en
+                label: Texto (EN)
+                type: text
+              - name: cards
+                label: Cartões de Informação (Contactos / Notas)
+                type: list
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{fields.cardLabel}"
+                fields:
+                  - name: cardLabel
+                    label: Título do Cartão
+                    type: string
+                  - name: items
+                    label: Linhas do Cartão
+                    type: list
+                    fields:
+                      - name: pt
+                        label: Texto (PT)
+                        type: text
+                      - name: en
+                        label: Texto (EN)
+                        type: text
+                      - name: url
+                        label: Link / E-mail (opcional)
+                        type: string
+              - name: colunasGuia
+                label: Guia de Colunas desta Tabela
+                type: string
+              - name: items
+                label: Linhas da Tabela
+                type: list
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{fields.col1_pt} — {fields.col2_pt}"
+                fields:
+                  - name: col1_pt
+                    label: Coluna 1 (PT — Tipo / Setor / Piso / Documento)
+                    type: string
+                  - name: col1_en
+                    label: Coluna 1 (EN)
+                    type: string
+                  - name: col2_pt
+                    label: Coluna 2 (PT — Modelo / Descrição / Horário / Qtd.)
+                    type: string
+                  - name: col2_en
+                    label: Coluna 2 (EN)
+                    type: string
+                  - name: url
+                    label: Link (URL do fabricante ou caminho anexos/ficheiro.pdf)
+                    type: string
+                  - name: col3_pt
+                    label: Coluna 3 (PT — Qtd. / Nota / L)
+                    type: string
+                  - name: col3_en
+                    label: Coluna 3 (EN)
+                    type: string
+                  - name: col4_pt
+                    label: Coluna 4 (PT — Observações / P / A máx.)
+                    type: text
+                  - name: col4_en
+                    label: Coluna 4 (EN)
+                    type: text
+                  - name: col5_pt
+                    label: Coluna 5 (PT — Acessórios / Material / A mín.)
+                    type: text
+                  - name: col6_pt
+                    label: Coluna 6 (PT — Carga Máx. SWL)
+                    type: string
+                  - name: notaLinhaPt
+                    label: Nota de Rodapé Interna da Tabela (PT — opcional)
+                    type: string
+                  - name: notaLinhaEn
+                    label: Nota de Rodapé Interna da Tabela (EN — opcional)
+                    type: string
