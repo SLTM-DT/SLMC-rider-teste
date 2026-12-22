@@ -1,231 +1,103 @@
 {
   "meta": {
-    "pageTitle": "São Luiz Teatro Municipal — Sala Luis Miguel Cintra | Rider Técnico / Technical Rider 2026–2027",
-    "topbarBrand": "Sala Luis Miguel Cintra · Rider Técnico",
-    "logoSrc": "imagens/logo-sao-luiz2.png",
-    "logoAlt": "São Luiz Teatro Municipal",
-    "docLogoSrc": "imagens/logo-sao-luiz.png",
-    "institution": "São Luiz Teatro Municipal",
-    "riderLabel": "Rider Técnico <span class=\"en-inline\">Technical rider</span> · 2026 / 2027",
     "lastUpdated": "Atualizado: 17/12/2026",
-    "venue": "Sala Luis Miguel Cintra",
-    "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra - Rider Técnico <span class=\"en-inline\">Technical Rider</span>",
-    "footerRight": "",
-    "footerDisclaimer": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.<span class=\"en-sub\">© 2026–2027 All rights reserved. External links are illustrative only and non-binding. Subject to change without notice.</span>",
-    "riderLabelPt": "Rider Técnico",
-    "riderLabelEn": "Technical rider · 2026 / 2027",
     "footerDisclaimerPt": "© 2026–2027 Todos os direitos reservados. As ligações externas são meramente ilustrativas e não vinculativas. Documento sujeito a alterações sem aviso prévio.",
     "footerDisclaimerEn": "© 2026–2027 All rights reserved. External links are illustrative only and non-binding. Subject to change without notice."
   },
-  "navigation": [
-    {
-      "href": "#info",
-      "label": "Info"
-    },
-    {
-      "href": "#sala-lmc",
-      "label": "1. Sala"
-    },
-    {
-      "href": "#maquinaria",
-      "label": "2. Maquinaria"
-    },
-    {
-      "href": "#iluminacao",
-      "label": "3. Iluminação"
-    },
-    {
-      "href": "#som",
-      "label": "4. Som"
-    },
-    {
-      "href": "#video",
-      "label": "5. Vídeo"
-    },
-    {
-      "href": "#comunicacoes",
-      "label": "6. Comunicações"
-    },
-    {
-      "href": "#anexos",
-      "label": "7. Anexos"
-    }
-  ],
-  "heroFigure": {
-    "type": "figure",
-    "src": "imagens/fachada-sao-luiz.jpg",
-    "alt": "Fachada do São Luiz Teatro Municipal no Chiado, Lisboa",
-    "caption": "© EGEAC, José Frade"
-  },
   "heroIntro": {
-    "type": "bilingual_intro",
     "pt": "Situado em pleno Chiado, zona nobre e central de Lisboa, o São Luiz é um dos mais emblemáticos teatros da cidade. Com mais de 130 anos de história, inaugurado a 22 de maio de 1894 como Theatro D. Amelia, já passou por várias remodelações e funcionou também como cinema. Hoje, abre-se à cidade com propostas de teatro, dança, música, performances, conversas, debates, conferências e muitos outros formatos que aqui encontram espaço de expressão.",
     "en": "Located in the heart of Chiado, noble area in the city centre, São Luiz Theatre is one of the most emblematic theatres of Lisbon. With more than 130 years of history after its opening on May 22nd, 1894, as Theatro D. Amelia, it’s been through many remodelling having also operated as a movie theatre. Today, it opens to the city of Lisbon offering theatre, dance, music, performance, talks, debates, conferences and many other formats that find a space for expression here."
   },
   "chapters": [
     {
-      "id": "info",
-      "title": "Localização, Contactos e Horários <em>Location, Contacts and Operating Hours</em>",
+      "titleLabel": "Localização, Contactos e Horários Location, Contacts and Operating Hours",
       "blocks": [
         {
-          "type": "info_grid",
+          "blockLabel": "Cartões: Morada e Contactos Gerais Address & General Contacts | Como Chegar How to Get There",
           "cards": [
             {
-              "neutral": false,
+              "cardLabel": "Morada e Contactos Gerais Address & General Contacts",
               "items": [
                 {
-                  "html": "<strong>Rua António Maria Cardoso, 38 · 1200-027 Lisboa</strong>",
-                  "class": "",
-                  "pt": "Rua António Maria Cardoso, 38 · 1200-027 Lisboa",
-                  "en": ""
+                  "pt": "Rua António Maria Cardoso, 38 · 1200-027 Lisboa"
                 },
                 {
-                  "html": "Tel.: <a href=\"tel:+351213257640\">(+351) 213 257 640</a>",
-                  "class": "",
-                  "pt": "Tel.: (+351) 213 257 640",
-                  "en": "",
-                  "url": "tel:+351213257640"
+                  "pt": "Tel.: (+351) 213 257 640"
                 },
                 {
-                  "html": "PT: <a href=\"https://www.teatrosaoluiz.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">www.teatrosaoluiz.pt</a>  |  EN: <a href=\"https://www.teatrosaoluiz.pt/en\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">www.teatrosaoluiz.pt/en</a>",
-                  "class": ""
-                },
-                {
-                  "html": "E-mail: <a href=\"mailto:info@teatrosaoluiz.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">info@teatrosaoluiz.pt</a>",
-                  "class": "",
                   "pt": "E-mail: info@teatrosaoluiz.pt",
-                  "en": "",
                   "url": "mailto:info@teatrosaoluiz.pt"
                 }
-              ],
-              "title": "Morada e Contactos Gerais <em>Address &amp; General Contacts</em>",
-              "cardLabel": "Morada e Contactos Gerais Address & General Contacts"
+              ]
             },
             {
-              "neutral": true,
+              "cardLabel": "Como Chegar How to Get There",
               "items": [
                 {
-                  "html": "<strong>Transportes Públicos</strong> <em class=\"en-sub\">Public Transport</em>",
-                  "class": "",
-                  "pt": "Transportes Públicos Public Transport",
-                  "en": ""
+                  "pt": "Transportes Públicos Public Transport"
                 },
                 {
-                  "html": "Metro: Linha Azul e Verde, estação Baixa-Chiado <span class=\"en-sub\">Subway: Blue and Green Line, Baixa-Chiado station</span>",
-                  "class": "",
                   "pt": "Metro: Linha Azul e Verde, estação Baixa-Chiado",
                   "en": "Subway: Blue and Green Line, Baixa-Chiado station"
                 },
                 {
-                  "html": "Autocarro<span class=\"en-mid\">Bus</span> 758  |  Elétrico<span class=\"en-mid\">Tram</span> 28, 24",
-                  "class": "",
-                  "pt": "Autocarro / Bus 758  |  Elétrico / Tram 28, 24",
-                  "en": ""
-                },
-                {
-                  "html": "<strong>GPS:</strong> 38° 42′ 33″ N, 9° 08′ 33″ O  ·  <a href=\"https://maps.app.goo.gl/XEsBNj51kG2epkxR7\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Mapa / Map</a>",
-                  "class": ""
+                  "pt": "Autocarro / Bus 758  |  Elétrico / Tram 28, 24"
                 }
-              ],
-              "title": "Como Chegar <em>How to Get There</em>",
-              "cardLabel": "Como Chegar How to Get There"
+              ]
             }
-          ],
-          "blockLabel": "Cartões: Morada e Contactos Gerais Address & General Contacts | Como Chegar How to Get There"
+          ]
         },
         {
-          "type": "info_grid",
+          "blockLabel": "Cartões: Contactos da Equipa Contacts | Visita Virtual 3D Virtual Tour",
           "cards": [
             {
-              "neutral": false,
+              "cardLabel": "Contactos da Equipa Contacts",
               "items": [
                 {
-                  "html": "<strong>Direção Técnica</strong> <span class=\"en-inline\">Technical Management</span>:<br> João Chicó — <a href=\"mailto:joaochico@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaochico@egeac.pt</a>",
-                  "class": "",
                   "pt": "Direção Técnica :\nJoão Chicó — joaochico@egeac.pt",
-                  "en": "Technical Management",
-                  "url": "mailto:joaochico@egeac.pt"
+                  "en": "Technical Management"
                 },
                 {
-                  "html": "<strong>Adjunto da Direção Técnica</strong> <span class=\"en-inline\">Deputy Technical Management</span>:<br> João Nunes — <a href=\"mailto:joaonunes@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaonunes@egeac.pt</a>",
-                  "class": "",
                   "pt": "Adjunto da Direção Técnica :\nJoão Nunes — joaonunes@egeac.pt",
                   "en": "Deputy Technical Management",
                   "url": "mailto:joaonunes@egeac.pt"
                 },
                 {
-                  "html": "<strong>Coordenação da Direção de Cena</strong> <span class=\"en-inline\">Stage Management</span>:<br> Marta Pedroso — <a href=\"mailto:martapedroso@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">martapedroso@egeac.pt</a>",
-                  "class": "",
                   "pt": "Coordenação da Direção de Cena :\nMarta Pedroso — martapedroso@egeac.pt",
                   "en": "Stage Management",
                   "url": "mailto:martapedroso@egeac.pt"
                 },
                 {
-                  "html": "<strong>Direção de Produção</strong> <span class=\"en-inline\">Production Management</span>:<br> Mafalda Santos — <a href=\"mailto:mafaldasantos@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">mafaldasantos@egeac.pt</a>",
-                  "class": "",
                   "pt": "Direção de Produção :\nMafalda Santos — mafaldasantos@egeac.pt",
                   "en": "Production Management",
                   "url": "mailto:mafaldasantos@egeac.pt"
                 }
-              ],
-              "title": "Contactos da Equipa <em>Contacts</em>",
-              "cardLabel": "Contactos da Equipa Contacts"
+              ]
             },
             {
-              "neutral": true,
+              "cardLabel": "Visita Virtual 3D Virtual Tour",
               "items": [
                 {
-                  "html": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">clique aqui</a>.",
-                  "class": "",
                   "pt": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal clique aqui.",
-                  "en": "",
                   "url": "https://my.matterport.com/show/?m=Wyy7hs77eEv"
                 },
                 {
-                  "html": "To view the 3D virtual tour of the São Luiz Theatre public and backstage areas <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">click here</a>.",
-                  "class": "en-line",
                   "pt": "To view the 3D virtual tour of the São Luiz Theatre public and backstage areas click here.",
-                  "en": "",
                   "url": "https://my.matterport.com/show/?m=Wyy7hs77eEv"
                 }
-              ],
-              "title": "Visita Virtual 3D <em>Virtual Tour</em>",
-              "cardLabel": "Visita Virtual 3D Virtual Tour"
+              ]
             }
-          ],
-          "blockLabel": "Cartões: Contactos da Equipa Contacts | Visita Virtual 3D Virtual Tour"
+          ]
         },
         {
-          "type": "figure",
-          "src": "imagens/entrada-atrio.jpg",
-          "alt": "Entrada e átrio do São Luiz Teatro Municipal",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/entrada-atrio.jpg)"
         },
         {
-          "type": "subchapter",
-          "title": "Horários <em>Operating Hours</em>",
           "blockLabel": "Horários Operating Hours"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Setor <em>Department</em>",
-              "class": ""
-            },
-            {
-              "html": "Horário <em>Schedule</em>",
-              "class": ""
-            },
-            {
-              "html": "Nota <em>Note</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — Horários Operating Hours",
           "colunasGuia": "Col 1: Setor Department | Col 2: Horário Schedule | Col 3: Nota Note",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Bilheteira",
@@ -233,8 +105,7 @@
               "col2_pt": "Todos os dias das 15h às 19h. Em dias de espetáculo funciona até à hora de início do mesmo e em dias de sessões matinais, abre uma hora antes do início.",
               "col2_en": "Daily from 3 pm to 7 pm. On performance days, it remains open until the start of the show, and on morning session days, it opens one hour before the start.",
               "col3_pt": "A bilheteira encerra nos dias 1 de janeiro, Domingo de Páscoa, 1 de maio, de 1 a 31 de agosto e nos dias 23, 24, 25 e 31 de dezembro.",
-              "col3_en": "The box office is closed on January 1st, Easter Sunday, May 1st, from August 1st to 31st, and on December 23rd, 24th, 25th, and 31st.",
-              "url": ""
+              "col3_en": "The box office is closed on January 1st, Easter Sunday, May 1st, from August 1st to 31st, and on December 23rd, 24th, 25th, and 31st."
             },
             {
               "col1_pt": "Equipa Técnica",
@@ -242,294 +113,181 @@
               "col2_pt": "10h00 às 13h00 · 14h30 às 18h30  ou  14h30 às 18h30 · 19h30 às 22h30",
               "col2_en": "10:00 am to 01:00 pm · 02:30 pm to 06:30 pm  or  02:30 pm to 06:30 pm · 07:30 pm to 10:30 pm",
               "col3_pt": "Em dias de apresentação os horários podem sofrer alterações.",
-              "col3_en": "Schedules are subject to change on show days.",
-              "url": ""
+              "col3_en": "Schedules are subject to change on show days."
             }
           ]
         },
         {
-          "type": "subchapter",
-          "id": "sala-lmc",
-          "title": "Sala Luis Miguel Cintra",
           "blockLabel": "Sala Luis Miguel Cintra"
         },
         {
-          "type": "figure",
-          "src": "imagens/vista-geral-sala.jpg",
-          "alt": "Vista geral da Sala Luis Miguel Cintra a partir do palco",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/vista-geral-sala.jpg)"
         },
         {
-          "type": "bilingual_intro",
+          "blockLabel": "Texto de Apresentação",
           "pt": "A Sala Luis Miguel Cintra, até 2016 nomeada como Sala Principal, tem arquitetura à italiana, sendo composta por primeira e segunda plateias, frisas, primeiro e segundo balcão, e camarotes. Com lotação máxima de 667 espectadores e um palco amplo dispõe ainda de fosso de orquestra e foi concebida para grandes apresentações. Pelos seus dourados e vermelhos, o seu enorme e inconfundível lustre e o seu teto pintado, mantém o encanto de finais do século XIX com que o São Luiz abriu portas e deslumbrou a cidade em 1894.",
-          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 667 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894.",
-          "blockLabel": "Texto de Apresentação"
+          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 667 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894."
         }
-      ],
-      "titleLabel": "Localização, Contactos e Horários Location, Contacts and Operating Hours"
+      ]
     },
     {
-      "id": "sala",
-      "title": "1. Especificações da Sala <em>Auditorium Specifications</em>",
+      "titleLabel": "1. Especificações da Sala Auditorium Specifications",
       "blocks": [
         {
-          "type": "subchapter",
-          "title": "Distribuição da Lotação <em>Capacity Distribution</em>",
           "blockLabel": "Distribuição da Lotação Capacity Distribution"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Piso <em>Floor</em>",
-              "class": ""
-            },
-            {
-              "html": "Setores <em>Seating Section</em>",
-              "class": ""
-            },
-            {
-              "html": "Lugares <em>Seats</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — Distribuição da Lotação Capacity Distribution",
           "colunasGuia": "Col 1: Piso Floor | Col 2: Setores Seating Section | Col 3: Lugares Seats",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Piso 0",
               "col1_en": "Ground Floor (366 Lugares · Seats)",
               "col2_pt": "1ª Plateia",
               "col2_en": "1st Stalls",
-              "col3_pt": "254",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "254"
             },
             {
               "col1_pt": "Piso 0",
               "col1_en": "Ground Floor (366 Lugares · Seats)",
               "col2_pt": "2ª Plateia",
               "col2_en": "2nd Stalls",
-              "col3_pt": "72",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "72"
             },
             {
               "col1_pt": "Piso 0",
               "col1_en": "Ground Floor (366 Lugares · Seats)",
               "col2_pt": "Frisas",
               "col2_en": "Boxes",
-              "col3_pt": "40",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "40"
             },
             {
               "col1_pt": "Piso 1 (126 Lugares · Seats)",
               "col1_en": "First Floor",
               "col2_pt": "1º Balcão",
               "col2_en": "1st Balcony",
-              "col3_pt": "44",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "44"
             },
             {
               "col1_pt": "Piso 1 (126 Lugares · Seats)",
               "col1_en": "First Floor",
               "col2_pt": "1º Balcão Lateral",
               "col2_en": "1st Side Balcony",
-              "col3_pt": "12",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "12"
             },
             {
               "col1_pt": "Piso 1 (126 Lugares · Seats)",
               "col1_en": "First Floor",
               "col2_pt": "Camarotes Centrais",
               "col2_en": "Central Boxes",
-              "col3_pt": "42",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "42"
             },
             {
               "col1_pt": "Piso 1 (126 Lugares · Seats)",
               "col1_en": "First Floor",
               "col2_pt": "Camarotes 1ª Lateral",
               "col2_en": "1st Tier Side Boxes",
-              "col3_pt": "28",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "28"
             },
             {
               "col1_pt": "Piso 2 (175 Lugares · Seats)",
               "col1_en": "Second Floor",
               "col2_pt": "2º Balcão",
               "col2_en": "2nd Balcony",
-              "col3_pt": "147",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "147"
             },
             {
               "col1_pt": "Piso 2 (175 Lugares · Seats)",
               "col1_en": "Second Floor",
               "col2_pt": "Camarotes 2ª Lateral",
               "col2_en": "2nd Tier Side Boxes",
-              "col3_pt": "28",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "28"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "Medidas <em>Dimensions</em>",
           "blockLabel": "Medidas Dimensions"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Espaço / Elemento <em>Area / Element</em>",
-              "class": ""
-            },
-            {
-              "html": "L <em>W</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "P <em>D</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "A <em>H</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — Medidas Dimensions",
           "colunasGuia": "Col 1: Espaço / Elemento Area / Element | Col 2: L W | Col 3: P D | Col 4: A H",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Palco",
               "col1_en": "Stage",
               "col2_pt": "21,20m",
-              "col2_en": "",
               "col3_pt": "14,46m",
-              "col3_en": "",
-              "col4_pt": "1,00m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "1,00m"
             },
             {
               "col1_pt": "Boca de Cena",
               "col1_en": "Proscenium",
               "col2_pt": "11,70m",
-              "col2_en": "",
               "col3_pt": "1,60m",
-              "col3_en": "",
-              "col4_pt": "8,30m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "8,30m"
             },
             {
               "col1_pt": "Palco à teia",
               "col1_en": "Stage to Grid",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
-              "col4_pt": "19,70m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "19,70m"
             },
             {
               "col1_pt": "Palco à 3ª Varanda",
               "col1_en": "Stage to 3rd Fly Floor",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
-              "col4_pt": "15,75m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "15,75m"
             },
             {
               "col1_pt": "Palco à 2ª Varanda",
               "col1_en": "Stage to 2nd Fly Floor",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
-              "col4_pt": "12,40m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "12,40m"
             },
             {
               "col1_pt": "Palco à 1ª Varanda",
               "col1_en": "Stage to 1st Fly Floor",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
-              "col4_pt": "8,90m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "8,90m"
             },
             {
               "col1_pt": "Boca de cena até à última vara",
               "col1_en": "Proscenium to Last Fly Bar",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "12,85m",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Fosso de orquestra (3 plataformas)",
               "col1_en": "Orchestra Pit (3 platforms)",
               "col2_pt": "3,45m / 4,25m / 3,45m",
-              "col2_en": "",
               "col3_pt": "3,00m",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Área das quarteladas",
               "col1_en": "Trapped area",
               "col2_pt": "15,60m",
-              "col2_en": "",
               "col3_pt": "8,40m",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Portão de carga",
               "col1_en": "Loading gate",
               "col2_pt": "2,60m",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
-              "col4_pt": "2,95m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "2,95m"
             },
             {
               "col1_pt": "Monta-cargas",
               "col1_en": "Goods lift",
               "col2_pt": "3,20m",
-              "col2_en": "",
               "col3_pt": "2,25m",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "notaLinhaPt": "Nota: O chão do palco fica a 1,70m da cota 0 do Portão de carga ·",
@@ -538,404 +296,255 @@
           ]
         },
         {
-          "type": "subchapter",
-          "title": "Caraterísticas <em>Features</em>",
           "blockLabel": "Caraterísticas Features"
         },
         {
-          "type": "info_grid",
+          "blockLabel": "Cartões: Palco e Boca de Cena Stage & Proscenium | Níveis do Fosso de Orquestra Orchestra Pit Levels",
           "cards": [
             {
-              "neutral": false,
+              "cardLabel": "Palco e Boca de Cena Stage & Proscenium",
               "items": [
                 {
-                  "html": "Palco sem inclinação<span class=\"en-inline\">Unraked stage</span>",
-                  "class": "",
                   "pt": "Palco sem inclinação",
                   "en": "Unraked stage"
                 },
                 {
-                  "html": "Cortina corta-fogo<span class=\"en-inline\">Safety Curtain</span>",
-                  "class": "",
                   "pt": "Cortina corta-fogo",
                   "en": "Safety Curtain"
                 },
                 {
-                  "html": "Pano de Boca (apenas abertura à alemã manual)<span class=\"en-inline\">House Curtain (manual fly opening only)</span>",
-                  "class": "",
                   "pt": "Pano de Boca (apenas abertura à alemã manual)",
                   "en": "House Curtain (manual fly opening only)"
                 }
-              ],
-              "title": "Palco e Boca de Cena <em>Stage &amp; Proscenium</em>",
-              "cardLabel": "Palco e Boca de Cena Stage & Proscenium"
+              ]
             },
             {
-              "neutral": true,
+              "cardLabel": "Níveis do Fosso de Orquestra Orchestra Pit Levels",
               "items": [
                 {
-                  "html": "Palco<span class=\"en-inline\">Stage</span>",
-                  "class": "",
                   "pt": "Palco",
                   "en": "Stage"
                 },
                 {
-                  "html": "Plateia<span class=\"en-inline\">Stalls Level</span>",
-                  "class": "",
                   "pt": "Plateia",
                   "en": "Stalls Level"
                 },
                 {
-                  "html": "Sub-Palco<span class=\"en-inline\">Understage</span>",
-                  "class": "",
                   "pt": "Sub-Palco",
                   "en": "Understage"
                 },
                 {
-                  "html": "Sub-Plateia (apenas plataforma central)<span class=\"en-inline\">Under-Stalls (central platform only)</span>",
-                  "class": "",
                   "pt": "Sub-Plateia (apenas plataforma central)",
                   "en": "Under-Stalls (central platform only)"
                 }
-              ],
-              "title": "Níveis do Fosso de Orquestra <em>Orchestra Pit Levels</em>",
-              "cardLabel": "Níveis do Fosso de Orquestra Orchestra Pit Levels"
+              ]
             }
-          ],
-          "blockLabel": "Cartões: Palco e Boca de Cena Stage & Proscenium | Níveis do Fosso de Orquestra Orchestra Pit Levels"
+          ]
         },
         {
-          "type": "info_grid",
+          "blockLabel": "Cartões: Régies Control Rooms | Lavandaria Laundry Room",
           "cards": [
             {
-              "neutral": false,
+              "cardLabel": "Régies Control Rooms",
               "items": [
                 {
-                  "html": "As régies situam-se atrás da segunda plateia, sob o primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",
-                  "class": "",
-                  "pt": "As régies situam-se atrás da segunda plateia, sob o primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",
-                  "en": ""
+                  "pt": "As régies situam-se atrás da segunda plateia, sob o primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central."
                 },
                 {
-                  "html": "The control rooms are situated behind the 2nd stalls, underneath the 1st balcony. The lighting and video control room is to stage left and the sound control room is to stage right, divided by the central aisle.",
-                  "class": "en-line",
-                  "pt": "The control rooms are situated behind the 2nd stalls, underneath the 1st balcony. The lighting and video control room is to stage left and the sound control room is to stage right, divided by the central aisle.",
-                  "en": ""
+                  "pt": "The control rooms are situated behind the 2nd stalls, underneath the 1st balcony. The lighting and video control room is to stage left and the sound control room is to stage right, divided by the central aisle."
                 }
-              ],
-              "title": "Régies <em>Control Rooms</em>",
-              "cardLabel": "Régies Control Rooms"
+              ]
             },
             {
-              "neutral": true,
+              "cardLabel": "Lavandaria Laundry Room",
               "items": [
                 {
-                  "html": "A lavandaria localiza-se no sub-palco (piso -2) estando equipada com 2 máquinas de lavar a roupa (8Kg) e 1 máquina de secar (10Kg).",
-                  "class": "",
-                  "pt": "A lavandaria localiza-se no sub-palco (piso -2) estando equipada com 2 máquinas de lavar a roupa (8Kg) e 1 máquina de secar (10Kg).",
-                  "en": ""
+                  "pt": "A lavandaria localiza-se no sub-palco (piso -2) estando equipada com 2 máquinas de lavar a roupa (8Kg) e 1 máquina de secar (10Kg)."
                 },
                 {
-                  "html": "The laundry room is in the understage area (level -2) and is equipped with 2 washing machines (8Kg) and 1 tumble dryer (10Kg).",
-                  "class": "en-line",
-                  "pt": "The laundry room is in the understage area (level -2) and is equipped with 2 washing machines (8Kg) and 1 tumble dryer (10Kg).",
-                  "en": ""
+                  "pt": "The laundry room is in the understage area (level -2) and is equipped with 2 washing machines (8Kg) and 1 tumble dryer (10Kg)."
                 }
-              ],
-              "title": "Lavandaria <em>Laundry Room</em>",
-              "cardLabel": "Lavandaria Laundry Room"
+              ]
             }
-          ],
-          "blockLabel": "Cartões: Régies Control Rooms | Lavandaria Laundry Room"
+          ]
         },
         {
-          "type": "subchapter",
-          "title": "Camarins <em>Dressing Rooms</em>",
           "blockLabel": "Camarins Dressing Rooms"
         },
         {
-          "type": "paragraph",
-          "html": "Os camarins localizam-se atrás do palco divididos em 4 pisos. Em cada piso existe uma instalação sanitária partilhada, equipada com chuveiro e água quente.\n      <span class=\"en-sub\">The dressing rooms are located backstage, distributed across 4 floors. On each floor, there is a shared toilet facility equipped with a shower and hot running water.</span>",
-          "class": "",
           "blockLabel": "Parágrafo de Texto",
           "pt": "Os camarins localizam-se atrás do palco divididos em 4 pisos. Em cada piso existe uma instalação sanitária partilhada, equipada com chuveiro e água quente.",
           "en": "The dressing rooms are located backstage, distributed across 4 floors. On each floor, there is a shared toilet facility equipped with a shower and hot running water."
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Piso <em>Floor</em>",
-              "class": ""
-            },
-            {
-              "html": "Designação <em>Section Name</em>",
-              "class": ""
-            },
-            {
-              "html": "Capacidade <em>Capacity</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — Camarins Dressing Rooms",
           "colunasGuia": "Col 1: Piso Floor | Col 2: Designação Section Name | Col 3: Capacidade Capacity",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Piso 0",
               "col1_en": "Ground Floor",
               "col2_pt": "Camarim VIP (W.C. privativo)",
               "col2_en": "En-suite Star Dressing Room",
-              "col3_pt": "4",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "4"
             },
             {
               "col1_pt": "Piso 1",
               "col1_en": "First Floor",
               "col2_pt": "Camarim1.1",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 1",
               "col1_en": "First Floor",
               "col2_pt": "Camarim1.2",
               "col2_en": "Dressing Room",
-              "col3_pt": "1",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "1"
             },
             {
               "col1_pt": "Piso 1",
               "col1_en": "First Floor",
               "col2_pt": "Camarim1.3",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 1",
               "col1_en": "First Floor",
               "col2_pt": "Camarim1.4",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 1",
               "col1_en": "First Floor",
               "col2_pt": "Camarim1.5",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 2",
               "col1_en": "Second Floor",
               "col2_pt": "Camarim2.1",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 2",
               "col1_en": "Second Floor",
               "col2_pt": "Camarim2.2",
               "col2_en": "Dressing Room",
-              "col3_pt": "1",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "1"
             },
             {
               "col1_pt": "Piso 2",
               "col1_en": "Second Floor",
               "col2_pt": "Camarim2.3",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 2",
               "col1_en": "Second Floor",
               "col2_pt": "Camarim2.4",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 2",
               "col1_en": "Second Floor",
               "col2_pt": "Camarim2.5",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 3",
               "col1_en": "Third Floor",
               "col2_pt": "Camarim3.1",
               "col2_en": "Dressing Room",
-              "col3_pt": "6",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "6"
             },
             {
               "col1_pt": "Piso 3",
               "col1_en": "Third Floor",
               "col2_pt": "Camarim3.2",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 3",
               "col1_en": "Third Floor",
               "col2_pt": "Camarim3.3",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             },
             {
               "col1_pt": "Piso 3",
               "col1_en": "Third Floor",
               "col2_pt": "Camarim3.4",
               "col2_en": "Dressing Room",
-              "col3_pt": "2",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "2"
             }
           ]
         }
-      ],
-      "titleLabel": "1. Especificações da Sala Auditorium Specifications"
+      ]
     },
     {
-      "id": "maquinaria",
-      "title": "2. Maquinaria de Cena e Estruturas <em>Stage Machinery and Structures</em>",
+      "titleLabel": "2. Maquinaria de Cena e Estruturas Stage Machinery and Structures",
       "blocks": [
         {
-          "type": "figure",
-          "src": "imagens/varanda-contrapesos.jpg",
-          "alt": "Varanda técnica e sistema de contrapesos da Sala Luis Miguel Cintra",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/varanda-contrapesos.jpg)"
         },
         {
-          "type": "subchapter",
-          "title": "2.1. Sistema de Varas <em>Fly Bars System</em>",
           "blockLabel": "2.1. Sistema de Varas Fly Bars System"
         },
         {
-          "type": "paragraph",
-          "html": "O sistema de controlo das varas motorizadas de velocidade variável é automatizado, permitindo a programação e gravação de deixas mecânicas.\n      <span class=\"en-sub\">The control system for the variable-speed motorised fly lines is automated, allowing for the programming and recording of scenic cues.</span>",
-          "class": "",
           "blockLabel": "Parágrafo de Texto",
           "pt": "O sistema de controlo das varas motorizadas de velocidade variável é automatizado, permitindo a programação e gravação de deixas mecânicas.",
           "en": "The control system for the variable-speed motorised fly lines is automated, allowing for the programming and recording of scenic cues."
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "L <em>W</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "A máx. <em>H</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "A mín. <em>H</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Carga Máx. <em>SWL</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — 2.1. Sistema de Varas Fly Bars System",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Qtd. Qty | Col 3: L W | Col 4: A máx. H | Col 5: A mín. H | Col 6: Carga Máx. SWL",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Contrapesada de curso duplo",
               "col1_en": "Double-purchase counterweight",
               "col2_pt": "6",
-              "col2_en": "",
               "col3_pt": "15m",
-              "col3_en": "",
               "col4_pt": "17,50m",
-              "col4_en": "",
               "col5_pt": "1,30m",
-              "col5_en": "",
-              "col6_pt": "300Kg",
-              "url": ""
+              "col6_pt": "300Kg"
             },
             {
               "col1_pt": "Contrapesada de curso simples",
               "col1_en": "Single-purchase counterweight",
               "col2_pt": "12",
-              "col2_en": "",
               "col3_pt": "15m",
-              "col3_en": "",
               "col4_pt": "17,50m",
-              "col4_en": "",
               "col5_pt": "1,30m",
-              "col5_en": "",
-              "col6_pt": "300Kg",
-              "url": ""
+              "col6_pt": "300Kg"
             },
             {
               "col1_pt": "Motorizada de velocidade variável",
               "col1_en": "Variable-speed motorised",
               "col2_pt": "15",
-              "col2_en": "",
               "col3_pt": "15m",
-              "col3_en": "",
               "col4_pt": "17,50m",
-              "col4_en": "",
               "col5_pt": "1,30m",
-              "col5_en": "",
-              "col6_pt": "400Kg",
-              "url": ""
+              "col6_pt": "400Kg"
             },
             {
-              "notaLinhaPt": "Nota: Velocidade máx. 8m/s; velocidade mín. 1m/s · Note: max. speed 8m/s; min. speed 1m/s",
-              "notaLinhaEn": ""
+              "notaLinhaPt": "Nota: Velocidade máx. 8m/s; velocidade mín. 1m/s · Note: max. speed 8m/s; min. speed 1m/s"
             },
             {
               "col1_pt": "Lateral motorizada de velocidade fixa",
               "col1_en": "Side Bar Fixed-speed motorised",
               "col2_pt": "8",
-              "col2_en": "",
               "col3_pt": "2,5m",
-              "col3_en": "",
               "col4_pt": "6,50m",
-              "col4_en": "",
               "col5_pt": "1,30m",
-              "col5_en": "",
-              "col6_pt": "100Kg",
-              "url": ""
+              "col6_pt": "100Kg"
             },
             {
               "notaLinhaPt": "Nota: As varas laterais operam diretamente sob as varandas técnicas. ·",
@@ -944,2251 +553,1355 @@
           ]
         },
         {
-          "type": "subchapter",
-          "title": "2.2. Motores e Elevadores <em>Hoists &amp; Lifts</em>",
           "blockLabel": "2.2. Motores e Elevadores Hoists & Lifts"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Item",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Localização <em>Location</em>",
-              "class": ""
-            },
-            {
-              "html": "Carga Máx. <em>SWL</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — 2.2. Motores e Elevadores Hoists & Lifts",
           "colunasGuia": "Col 1: Item | Col 2: Qtd. Qty | Col 3: Localização Location | Col 4: Carga Máx. SWL",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Motores pontuais de corrente",
               "col1_en": "Chain point hoists",
               "col2_pt": "2",
-              "col2_en": "",
               "col3_pt": "Fixados na falsa teia",
               "col3_en": "Fixed to the over-grid",
               "col4_pt": "500Kg / cada",
-              "col4_en": "each",
-              "url": ""
+              "col4_en": "each"
             },
             {
               "col1_pt": "Elevadores do fosso de orquestra",
               "col1_en": "Orchestra lifts",
               "col2_pt": "3",
-              "col2_en": "",
               "col3_pt": "Plataformas elevatórias do fosso",
               "col3_en": "Orchestra pit lift platforms",
               "col4_pt": "1000Kg / cada",
-              "col4_en": "each",
-              "url": ""
+              "col4_en": "each"
             },
             {
               "col1_pt": "Monta-cargas",
               "col1_en": "Goods lift",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "Bastidor direita de cena",
               "col3_en": "Stage left wing",
-              "col4_pt": "500Kg",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "500Kg"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "2.3. Concha Acústica <em>Acoustic Shell</em>",
           "blockLabel": "2.3. Concha Acústica Acoustic Shell"
         },
         {
-          "neutral": true,
-          "items": [
-            {
-              "html": "<strong>Componentes:</strong> 4 painéis de teto, 8 painéis laterais suspensos e 2 painéis de fundo suspensos. <span class=\"en-sub\">Components: 4 ceiling panels, 8 flown side towers, and 2 flown rear towers.</span>",
-              "class": "",
-              "pt": "Componentes: 4 painéis de teto, 8 painéis laterais suspensos e 2 painéis de fundo suspensos.",
-              "en": "Components: 4 ceiling panels, 8 flown side towers, and 2 flown rear towers."
-            },
-            {
-              "html": "<strong>Configurações:</strong> 2 configurações disponíveis - Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups - Large and Small.</span>",
-              "class": "",
-              "pt": "Configurações: 2 configurações disponíveis - Grande e Pequena.",
-              "en": "Configurations: 2 available setups - Large and Small."
-            }
-          ],
-          "type": "info_card",
           "blockLabel": "2.3. Concha Acústica Acoustic Shell"
         },
         {
-          "type": "subchapter",
-          "title": "2.4. Vestimenta de Palco <em>Stage Drapery</em>",
           "blockLabel": "2.4. Vestimenta de Palco Stage Drapery"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "L <em>W</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "A <em>H</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Material/Cor <em>Material/Color</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — 2.4. Vestimenta de Palco Stage Drapery",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Qtd. Qty | Col 3: L W | Col 4: A H | Col 5: Material/Cor Material/Color",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Bambolina Régia Fixa",
               "col1_en": "Fixed House Border",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "12,00m",
-              "col3_en": "",
               "col4_pt": "4,00m",
-              "col4_en": "",
-              "col5_pt": "Veludo bordô",
-              "col5_en": "Burgundy velvet",
-              "url": ""
+              "col5_pt": "Veludo bordô"
             },
             {
               "col1_pt": "Pano de Boca",
               "col1_en": "House Curtain",
               "col2_pt": "2",
-              "col2_en": "",
               "col3_pt": "12,00m",
-              "col3_en": "",
               "col4_pt": "10,00m",
-              "col4_en": "",
-              "col5_pt": "Veludo bordô",
-              "col5_en": "Burgundy velvet",
-              "url": ""
+              "col5_pt": "Veludo bordô"
             },
             {
               "col1_pt": "Meios fundos",
               "col1_en": "Half-backcloths",
               "col2_pt": "2",
-              "col2_en": "",
               "col3_pt": "12,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "Flanela de lã preta",
-              "col5_en": "Black wool serge",
-              "url": ""
+              "col5_pt": "Flanela de lã preta"
             },
             {
               "col1_pt": "Fundo",
               "col1_en": "Full backcloth",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "17,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "Flanela de lã preta",
-              "col5_en": "Black wool serge",
-              "url": ""
+              "col5_pt": "Flanela de lã preta"
             },
             {
               "col1_pt": "Pernas",
               "col1_en": "Legs",
               "col2_pt": "14",
-              "col2_en": "",
               "col3_pt": "3,50m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "Flanela de lã preta",
-              "col5_en": "Black wool serge",
-              "url": ""
+              "col5_pt": "Flanela de lã preta"
             },
             {
               "col1_pt": "Bambolinas",
               "col1_en": "Borders",
               "col2_pt": "7",
-              "col2_en": "",
               "col3_pt": "17,00m",
-              "col3_en": "",
               "col4_pt": "3,00m",
-              "col4_en": "",
-              "col5_pt": "Flanela de lã preta",
-              "col5_en": "Black wool serge",
-              "url": ""
+              "col5_pt": "Flanela de lã preta"
             },
             {
               "col1_pt": "Ciclorama",
               "col1_en": "Cyclorama",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "15,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "PVC cinzento-médio",
-              "col5_en": "Mid-grey PVC",
-              "url": ""
+              "col5_pt": "PVC cinzento-médio"
             },
             {
               "col1_pt": "Ciclorama",
               "col1_en": "Cyclorama",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "17,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "PVC cinzento-antracite",
-              "col5_en": "Charcoal grey PVC",
-              "url": ""
+              "col5_pt": "PVC cinzento-antracite"
             },
             {
               "col1_pt": "Ciclorama",
               "col1_en": "Cyclorama",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "15,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "PVC branco",
-              "col5_en": "White PVC",
-              "url": ""
+              "col5_pt": "PVC branco"
             },
             {
               "col1_pt": "Tule",
               "col1_en": "Tulle",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "17,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "Preto",
-              "col5_en": "Black",
-              "url": ""
+              "col5_pt": "Preto"
             },
             {
               "col1_pt": "Tule",
               "col1_en": "Tulle",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "15,00m",
-              "col3_en": "",
               "col4_pt": "8,00m",
-              "col4_en": "",
-              "col5_pt": "Branco",
-              "col5_en": "White",
-              "url": ""
+              "col5_pt": "Branco"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "2.5. Equipamento e Acessórios de Palco <em>Stage Equipment &amp; Accessories</em>",
           "blockLabel": "2.5. Equipamento e Acessórios de Palco Stage Equipment & Accessories"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "L <em>W</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "P <em>D</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "A <em>H</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Carga Máx. <em>SWL</em>",
-              "class": "col-center"
-            }
-          ],
           "blockLabel": "Tabela — 2.5. Equipamento e Acessórios de Palco Stage Equipment & Accessories",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Qtd. Qty | Col 3: L W | Col 4: P D | Col 5: A H | Col 6: Carga Máx. SWL",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Praticáveis Nivoflex Professional",
               "col1_en": "Nivoflex Professional platforms",
               "col2_pt": "26",
-              "col2_en": "",
+              "url": "https://www.schnakenberg.de/en/mobile-platform-systems/nivoflex-scissor-platforms/nivoflex-professional.html",
               "col3_pt": "2,00m",
-              "col3_en": "",
               "col4_pt": "1,00m",
-              "col4_en": "",
               "col5_pt": "Regulável em Incrementos de 20 cm (máx. 100 cm)",
-              "col5_en": "Adjustable in 20 cm increments (max. 100 cm)",
-              "col6_pt": "750 kg/m²",
-              "url": "https://www.schnakenberg.de/en/mobile-platform-systems/nivoflex-scissor-platforms/nivoflex-professional.html"
+              "col6_pt": "750 kg/m²"
             },
             {
               "col1_pt": "Praticáveis Mott Stage Universal",
               "col1_en": "Mott Stage Universal platforms",
               "col2_pt": "10",
-              "col2_en": "",
+              "url": "https://mott.de/",
               "col3_pt": "2,00m",
-              "col3_en": "",
               "col4_pt": "1,00m",
-              "col4_en": "",
               "col5_pt": "Regulável em Incrementos de 20 cm (máx. 100 cm)",
-              "col5_en": "Adjustable in 20 cm increments (max. 100 cm)",
-              "col6_pt": "750 kg/m²",
-              "url": "https://mott.de/"
+              "col6_pt": "750 kg/m²"
             },
             {
               "col1_pt": "Chão de dança reversível preto/branco (rolos)",
               "col1_en": "Reversible black/white Marley floor (rolls)",
               "col2_pt": "8",
-              "col2_en": "",
               "col3_pt": "1,60m",
-              "col3_en": "",
               "col4_pt": "17,00m",
-              "col4_en": "",
               "col5_pt": "—",
-              "col5_en": "",
-              "col6_pt": "—",
-              "url": ""
+              "col6_pt": "—"
             },
             {
               "col1_pt": "Chão de dança branco (rolos)",
               "col1_en": "White Marley floor (rolls)",
               "col2_pt": "8",
-              "col2_en": "",
               "col3_pt": "1,60m",
-              "col3_en": "",
               "col4_pt": "17,00m",
-              "col4_en": "",
               "col5_pt": "—",
-              "col5_en": "",
-              "col6_pt": "—",
-              "url": ""
+              "col6_pt": "—"
             },
             {
               "col1_pt": "Escada Tallescope Model 50524",
               "col1_en": "Tallescope access ladder",
               "col2_pt": "1",
-              "col2_en": "",
+              "url": "https://www.tallescope.co.uk/tallescopes/tallescope-models/",
               "col3_pt": "—",
-              "col3_en": "",
               "col4_pt": "—",
-              "col4_en": "",
               "col5_pt": "4,65m / 7,50m",
-              "col5_en": "",
-              "col6_pt": "115Kg",
-              "url": "https://www.tallescope.co.uk/tallescopes/tallescope-models/"
+              "col6_pt": "115Kg"
             },
             {
               "col1_pt": "Escadotes pequenos",
               "col1_en": "Small A-frame step ladders",
               "col2_pt": "2",
-              "col2_en": "",
               "col3_pt": "—",
-              "col3_en": "",
               "col4_pt": "—",
-              "col4_en": "",
               "col5_pt": "—",
-              "col5_en": "",
-              "col6_pt": "—",
-              "url": ""
+              "col6_pt": "—"
             },
             {
               "col1_pt": "Tripés Varytec Wind Up 85 kg TÜV",
               "col1_en": "Tripods",
               "col2_pt": "2",
-              "col2_en": "",
+              "url": "https://www.thomann.pt/varytec_wind_up_85_kg.htm",
               "col3_pt": "—",
-              "col3_en": "",
               "col4_pt": "—",
-              "col4_en": "",
               "col5_pt": "1,75m – 4,00m",
-              "col5_en": "",
-              "col6_pt": "85Kg",
-              "url": "https://www.thomann.pt/varytec_wind_up_85_kg.htm"
+              "col6_pt": "85Kg"
             }
           ]
         },
         {
-          "type": "figure",
-          "src": "imagens/mobiliario-orquestra.jpg",
-          "alt": "Mobiliário de orquestra e praticáveis em palco",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/mobiliario-orquestra.jpg)"
         },
         {
-          "type": "subchapter",
-          "title": "2.6. Mobiliário de Orquestra e Instrumentos <em>Orchestra Furniture and Instruments</em>",
           "blockLabel": "2.6. Mobiliário de Orquestra e Instrumentos Orchestra Furniture and Instruments"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Item",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 2.6. Mobiliário de Orquestra e Instrumentos Orchestra Furniture and Instruments",
           "colunasGuia": "Col 1: Item | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Cadeiras de orquestra",
               "col1_en": "Orchestra chairs",
               "col2_pt": "—",
-              "col2_en": "",
               "col3_pt": "30",
-              "col3_en": "",
               "col4_pt": "Cor: preta",
-              "col4_en": "Colour: black",
-              "url": ""
+              "col4_en": "Colour: black"
             },
             {
               "col1_pt": "Estantes de música",
               "col1_en": "Music stands",
               "col2_pt": "K&M 118/1",
-              "col2_en": "",
+              "url": "https://www.k-m.de/en/music-stands-with-non-collapsible-desk/118-1-orchestra-music-stand-black-stand-black-aluminum-desk",
               "col3_pt": "24",
-              "col3_en": "",
               "col4_pt": "Cor: preta",
-              "col4_en": "Colour: black",
-              "url": "https://www.k-m.de/en/music-stands-with-non-collapsible-desk/118-1-orchestra-music-stand-black-stand-black-aluminum-desk"
+              "col4_en": "Colour: black"
             },
             {
               "col1_pt": "Estante para maestro",
               "col1_en": "Conductor's music stand",
               "col2_pt": "K&M 12335",
-              "col2_en": "",
+              "url": "https://www.k-m.de/en/products/music-stands/conductor-stands/12335-orchestra-conductor-stand-desk-black?number=12335-000-55",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Cor: preta",
-              "col4_en": "Colour: black",
-              "url": "https://www.k-m.de/en/products/music-stands/conductor-stands/12335-orchestra-conductor-stand-desk-black?number=12335-000-55"
+              "col4_en": "Colour: black"
             },
             {
               "col1_pt": "Cadeiras de orquestra",
               "col1_en": "Orchestra chairs",
               "col2_pt": "Kolberg 3106",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Orchestra-chair-3106/3106-50.F-4017",
               "col3_pt": "100",
-              "col3_en": "",
               "col4_pt": "Cor: vermelho",
-              "col4_en": "Colour: red",
-              "url": "https://kolberg.com/en/Orchestra-chair-3106/3106-50.F-4017"
+              "col4_en": "Colour: red"
             },
             {
               "col1_pt": "Cadeiras de orquestra reguláveis",
               "col1_en": "Adjustable orchestra chairs",
               "col2_pt": "Kolberg 3100H",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Orchestra-chair-3100H-with-height-adjustable-comfort-seat/3100H.F-9323",
               "col3_pt": "14",
-              "col3_en": "",
               "col4_pt": "Cor: vermelho\nh: 48 to 53 cm",
-              "col4_en": "Colour: red",
-              "url": "https://kolberg.com/en/Orchestra-chair-3100H-with-height-adjustable-comfort-seat/3100H.F-9323"
+              "col4_en": "Colour: red"
             },
             {
               "col1_pt": "Cadeiras de orquestra reguláveis",
               "col1_en": "Adjustable orchestra chairs",
               "col2_pt": "Kolberg 3105",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Orchestra-harp-chair-Comfort-3105/3105.F-9264",
               "col3_pt": "8",
-              "col3_en": "",
               "col4_pt": "Cor: vermelho\nh: 42 to 55 cm",
-              "col4_en": "Colour: red",
-              "url": "https://kolberg.com/en/Orchestra-harp-chair-Comfort-3105/3105.F-9264"
+              "col4_en": "Colour: red"
             },
             {
               "col1_pt": "Cadeiras de orquestra reguláveis",
               "col1_en": "Adjustable orchestra chairs",
               "col2_pt": "Kolberg 3090",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Double-bass-chair-Comfort-with-two-adjustable-foot-rests-3090/AV-3090",
               "col3_pt": "14",
-              "col3_en": "",
               "col4_pt": "Cor: vermelho\nh: 67 to 80 cm",
-              "col4_en": "Colour: red",
-              "url": "https://kolberg.com/en/Double-bass-chair-Comfort-with-two-adjustable-foot-rests-3090/AV-3090"
+              "col4_en": "Colour: red"
             },
             {
               "col1_pt": "Cadeiras para Maestro / Tímp. / Perc.",
               "col1_en": "Conductor's / Timp. / Perc. chairs",
               "col2_pt": "Kolberg 3110",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Timpani-percussion-chair-Comfort-3110/3110.F-9338",
               "col3_pt": "3",
-              "col3_en": "",
               "col4_pt": "Cor: vermelho",
-              "col4_en": "Colour: red",
-              "url": "https://kolberg.com/en/Timpani-percussion-chair-Comfort-3110/3110.F-9338"
+              "col4_en": "Colour: red"
             },
             {
               "col1_pt": "Estantes de música em madeira",
               "col1_en": "Wooden music stands",
               "col2_pt": "Kolberg 4210B",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Music-stand-desk-wood-single-shelf-with-pencil-groove/4210BR",
               "col3_pt": "80",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://kolberg.com/en/Music-stand-desk-wood-single-shelf-with-pencil-groove/4210BR"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Estantes para maestro em madeira",
               "col1_en": "Wooden conductor's music stands",
               "col2_pt": "Kolberg 4501",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Conductor-s-music-stand-with-1-supporting-tube/4501",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://kolberg.com/en/Conductor-s-music-stand-with-1-supporting-tube/4501"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Tabuleiros para acessórios de Percussão",
               "col1_en": "Percussion accessory trays",
               "col2_pt": "Kolberg 230",
-              "col2_en": "",
+              "url": "https://kolberg.com/en/Percussion-trap-tray-wood/230",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Material: madeira",
-              "col4_en": "Material: wood",
-              "url": "https://kolberg.com/en/Percussion-trap-tray-wood/230"
+              "col4_en": "Material: wood"
             },
             {
               "col1_pt": "Luzes duplas para estante",
               "col1_en": "Double music stand lights",
               "col2_pt": "K&M 12260",
-              "col2_en": "",
+              "url": "https://www.mapadesons.pt/pt/produto/iluminacao-de-estantes-km-12260/",
               "col3_pt": "80",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.mapadesons.pt/pt/produto/iluminacao-de-estantes-km-12260/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Piano de cauda de concerto",
               "col1_en": "Concert grand piano",
               "col2_pt": "Steinway & Sons Model D",
-              "col2_en": "",
+              "url": "https://www.steinway.com/pianos/steinway/grand/model-d?srsltid=AfmBOopBbzw6jScgjCAZv9bm2F3GhOqKtbKgC8SYNsI5EkqHbVgKfO4i",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.steinway.com/pianos/steinway/grand/model-d?srsltid=AfmBOopBbzw6jScgjCAZv9bm2F3GhOqKtbKgC8SYNsI5EkqHbVgKfO4i"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Piano de cauda de concerto Concert grand piano",
-              "col1_en": "",
               "col2_pt": "Grotrian-Steinweg",
-              "col2_en": "",
+              "url": "https://www.grotrian.de/en/instruments/grand-pianos/",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.grotrian.de/en/instruments/grand-pianos/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Banco hidráulico para piano",
               "col1_en": "Hydraulic piano stool",
               "col2_pt": "Hidrau",
-              "col2_en": "",
               "col3_pt": "3",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             }
           ]
         }
-      ],
-      "titleLabel": "2. Maquinaria de Cena e Estruturas Stage Machinery and Structures"
+      ]
     },
     {
-      "id": "iluminacao",
-      "title": "3. Iluminação e Efeitos <em>Lighting and Effects</em>",
+      "titleLabel": "3. Iluminação e Efeitos Lighting and Effects",
       "blocks": [
         {
-          "type": "info_grid",
+          "blockLabel": "Cartões: Distribuição de Energia Power Distribution | Distribuição de DMX e Rede DMX and Network Distribution",
           "cards": [
             {
-              "neutral": false,
+              "cardLabel": "Distribuição de Energia Power Distribution",
               "items": [
                 {
-                  "html": "<strong>Alimentação Principal:</strong> Trifásico + Neutro + Terra (380V/220V) <span class=\"en-sub\">Main Power Supply: 3-Phase + Neutral + Earth (380V/220V)</span>",
-                  "class": "",
                   "pt": "Alimentação Principal: Trifásico + Neutro + Terra (380V/220V)",
                   "en": "Main Power Supply: 3-Phase + Neutral + Earth (380V/220V)"
                 },
                 {
-                  "html": "<strong>Amperagem:</strong> 125A por fase <span class=\"en-sub\">Amperage: 125A per phase</span>",
-                  "class": "",
                   "pt": "Amperagem: 125A por fase",
                   "en": "Amperage: 125A per phase"
                 }
-              ],
-              "title": "Distribuição de Energia <em>Power Distribution</em>",
-              "cardLabel": "Distribuição de Energia Power Distribution"
+              ]
             },
             {
-              "neutral": true,
+              "cardLabel": "Distribuição de DMX e Rede DMX and Network Distribution",
               "items": [
                 {
-                  "html": "<strong>Protocolo</strong>: DMX-512A / Art-Net / sACN<span class=\"en-inline\">Protocol</span>",
-                  "class": "",
                   "pt": "Protocolo: DMX-512A / Art-Net / sACN",
                   "en": "Protocol"
                 },
                 {
-                  "html": "<strong>Linhas de Sinal:</strong> 7x linhas DMX da FOH para o Palco <span class=\"en-sub\">Signal Lines: 7x DMX lines from FOH to Stage</span>",
-                  "class": "",
                   "pt": "Linhas de Sinal: 7x linhas DMX da FOH para o Palco",
                   "en": "Signal Lines: 7x DMX lines from FOH to Stage"
                 },
                 {
-                  "html": "<strong>Linhas de rede:</strong> 1x linha de rede Cat6A dedicada do FOH para o palco <span class=\"en-sub\">Network line: 1x Cat6A dedicated network line from FOH to Stage</span>",
-                  "class": "",
                   "pt": "Linhas de rede: 1x linha de rede Cat6A dedicada do FOH para o palco",
                   "en": "Network line: 1x Cat6A dedicated network line from FOH to Stage"
                 }
-              ],
-              "title": "Distribuição de DMX e Rede <em>DMX and Network Distribution</em>",
-              "cardLabel": "Distribuição de DMX e Rede DMX and Network Distribution"
+              ]
             }
-          ],
-          "blockLabel": "Cartões: Distribuição de Energia Power Distribution | Distribuição de DMX e Rede DMX and Network Distribution"
+          ]
         },
         {
-          "type": "figure",
-          "src": "imagens/varas-luz.jpg",
-          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/varas-luz.jpg)"
         },
         {
-          "type": "subchapter",
-          "title": "3.1. Projetores Convencionais <em>Conventional Fixtures</em>",
           "blockLabel": "3.1. Projetores Convencionais Conventional Fixtures"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            },
-            {
-              "html": "Acessórios <em>Accessories</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 3.1. Projetores Convencionais Conventional Fixtures",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes | Col 5: Acessórios Accessories",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Recortes",
               "col1_en": "Profiles",
               "col2_pt": "RJ 714SX",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/profilespots/700SX2.html",
               "col3_pt": "14",
-              "col3_en": "",
               "col4_pt": "Zoom 15º/40º · 2kW · Fixos na FOH",
               "col4_en": "Fixed FOH Lighting",
-              "col5_pt": "14 Porta-Filtros / Color Frame\n14 Porta-Gobos / Gobo holders\n14 Iris",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/profilespots/700SX2.html"
+              "col5_pt": "14 Porta-Filtros / Color Frame\n14 Porta-Gobos / Gobo holders\n14 Iris"
             },
             {
               "col1_pt": "Recortes",
               "col1_en": "Profiles",
               "col2_pt": "RJ 611SX",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/profilespots/600SX.html",
               "col3_pt": "10",
-              "col3_en": "",
               "col4_pt": "Zoom 11º/26º · Fixos na FOH",
               "col4_en": "Fixed FOH Lighting",
-              "col5_pt": "10 Porta-Filtros / Color Frame\n10 Porta-Gobos / Gobo holders\n10 Iris",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/profilespots/600SX.html"
+              "col5_pt": "10 Porta-Filtros / Color Frame\n10 Porta-Gobos / Gobo holders\n10 Iris"
             },
             {
               "col1_pt": "Recortes",
               "col1_en": "Profiles",
               "col2_pt": "RJ 611SX",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/profilespots/600SX.html",
               "col3_pt": "18",
-              "col3_en": "",
               "col4_pt": "Zoom 11º/26º",
-              "col4_en": "",
-              "col5_pt": "34 Porta-Filtros / Color Frame\n34 Porta-Gobos / Gobo holders\n26 Iris",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/profilespots/600SX.html"
+              "col5_pt": "34 Porta-Filtros / Color Frame\n34 Porta-Gobos / Gobo holders\n26 Iris"
             },
             {
               "col1_pt": "Recortes",
               "col1_en": "Profiles",
               "col2_pt": "RJ 613SX",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/profilespots/600SX.html",
               "col3_pt": "16",
-              "col3_en": "",
               "col4_pt": "Zoom 28º/54º",
-              "col4_en": "",
-              "col5_pt": "34 Porta-Filtros / Color Frame\n34 Porta-Gobos / Gobo holders\n26 Iris",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/profilespots/600SX.html"
+              "col5_pt": "34 Porta-Filtros / Color Frame\n34 Porta-Gobos / Gobo holders\n26 Iris"
             },
             {
               "col1_pt": "PC / Fresnel",
-              "col1_en": "",
               "col2_pt": "RJ 329 HPC",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/singlelenslum/329h.html",
               "col3_pt": "8",
-              "col3_en": "",
               "col4_pt": "PC 2kW",
-              "col4_en": "",
-              "col5_pt": "8 Porta-Filtros / Color Frame\n8 Palas / Barndoors",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/singlelenslum/329h.html"
+              "col5_pt": "8 Porta-Filtros / Color Frame\n8 Palas / Barndoors"
             },
             {
               "col1_pt": "PC / Fresnel",
-              "col1_en": "",
               "col2_pt": "RJ 310 HPC",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/singlelenslum/310h.html",
               "col3_pt": "30",
-              "col3_en": "",
               "col4_pt": "PC 1kW",
-              "col4_en": "",
-              "col5_pt": "40 Porta-Filtros \n40 Palas",
-              "col5_en": "Color Frame / Barndoors",
-              "url": "https://www.robertjuliat.com/singlelenslum/310h.html"
+              "col5_pt": "40 Porta-Filtros \n40 Palas"
             },
             {
               "col1_pt": "PC / Fresnel",
-              "col1_en": "",
               "col2_pt": "RJ 310 HF",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/singlelenslum/310h.html",
               "col3_pt": "30",
-              "col3_en": "",
               "col4_pt": "Fresnel 1kW",
-              "col4_en": "",
-              "col5_pt": "40 Porta-Filtros \n40 Palas",
-              "col5_en": "Color Frame / Barndoors",
-              "url": "https://www.robertjuliat.com/singlelenslum/310h.html"
+              "col5_pt": "40 Porta-Filtros \n40 Palas"
             },
             {
               "col1_pt": "PAR64",
-              "col1_en": "",
               "col2_pt": "Vision",
-              "col2_en": "",
               "col3_pt": "36",
-              "col3_en": "",
               "col4_pt": "Lâmpadas: CP60; CP61; CP62",
               "col4_en": "Lamps",
-              "col5_pt": "36 Porta-Filtros",
-              "col5_en": "Color Frame",
-              "url": ""
+              "col5_pt": "36 Porta-Filtros"
             },
             {
               "col1_pt": "Follow Spot",
-              "col1_en": "",
               "col2_pt": "RJ Aramis 1013",
-              "col2_en": "",
+              "url": "https://www.robertjuliat.com/followspots/aramis.html",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "2.5kW",
-              "col4_en": "",
-              "col5_pt": "—",
-              "col5_en": "",
-              "url": "https://www.robertjuliat.com/followspots/aramis.html"
+              "col5_pt": "—"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "3.2. Projetores Robotizados e LED <em>Automated Fixtures</em>",
           "blockLabel": "3.2. Projetores Robotizados e LED Automated Fixtures"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 3.2. Projetores Robotizados e LED Automated Fixtures",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Profiles",
-              "col1_en": "",
               "col2_pt": "Ayrton Rivale",
-              "col2_en": "",
+              "url": "https://www.ayrton.eu/produit/rivale-profile/",
               "col3_pt": "7",
-              "col3_en": "",
               "col4_pt": "30.000 lm; Zoom 4º/52º\nMode: Extended (65 ch)\n1 Unidade de reserva",
-              "col4_en": "1 Spare unit",
-              "url": "https://www.ayrton.eu/produit/rivale-profile/"
+              "col4_en": "1 Spare unit"
             },
             {
               "col1_pt": "Wash",
-              "col1_en": "",
               "col2_pt": "F&S Light Wash Zoom",
-              "col2_en": "",
+              "url": "https://euroshopmusic.com/produto/wash-zoom-19x15-w-led-bsw/",
               "col3_pt": "7",
-              "col3_en": "",
-              "col4_pt": "9x 15W RGBW; Zoom 8º/60º\nMode: 16 ch (Ventoinhas ruidosas / Noisy cooling fans)\n1 Unidade de reserva / 1 Spare unit",
-              "col4_en": "",
-              "url": "https://euroshopmusic.com/produto/wash-zoom-19x15-w-led-bsw/"
+              "col4_pt": "9x 15W RGBW; Zoom 8º/60º\nMode: 16 ch (Ventoinhas ruidosas / Noisy cooling fans)\n1 Unidade de reserva / 1 Spare unit"
             },
             {
               "col1_pt": "PARLed",
-              "col1_en": "",
               "col2_pt": "Leding Super Solar Zoom v.3",
-              "col2_en": "",
+              "url": "https://leding.pt/produto/supersolar-v-3/",
               "col3_pt": "16",
-              "col3_en": "",
               "col4_pt": "14x 20W multichip RGBW; Zoom 8º/40º\nMode: TR-16 (17 ch)\n2 Unidades de reserva",
-              "col4_en": "2 Spare units",
-              "url": "https://leding.pt/produto/supersolar-v-3/"
+              "col4_en": "2 Spare units"
             },
             {
               "col1_pt": "Projetores de Ciclorama",
               "col1_en": "Cyclorama Projector",
               "col2_pt": "ETC ColorSource CYC",
-              "col2_en": "",
+              "url": "https://www.etcconnect.com/Products/Entertainment-Fixtures/ColorSource-CYC/Features.aspx?LangType=1033",
               "col3_pt": "16",
-              "col3_en": "",
-              "col4_pt": "4.000 lm max; RGBIL\nMode: Direct (7 ch)",
-              "col4_en": "",
-              "url": "https://www.etcconnect.com/Products/Entertainment-Fixtures/ColorSource-CYC/Features.aspx?LangType=1033"
+              "col4_pt": "4.000 lm max; RGBIL\nMode: Direct (7 ch)"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "3.3. Efeitos <em>Effects</em>",
           "blockLabel": "3.3. Efeitos Effects"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 3.3. Efeitos Effects",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Hazer",
-              "col1_en": "",
               "col2_pt": "MDG ATMe",
-              "col2_en": "",
+              "url": "https://www.mdgfog.com/en/atme",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.mdgfog.com/en/atme"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Strobe",
-              "col1_en": "",
               "col2_pt": "Martin Atomic 3000 DMX",
-              "col2_en": "",
+              "url": "https://www.martin.com/en/products/atomic-3000-dmx",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.martin.com/en/products/atomic-3000-dmx"
+              "col4_pt": "—"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "3.4. Dimmers e Controlo <em>Dimmers and Control</em>",
           "blockLabel": "3.4. Dimmers e Controlo Dimmers and Control"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 3.4. Dimmers e Controlo Dimmers and Control",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Dimmers",
-              "col1_en": "",
               "col2_pt": "Strand LD90",
-              "col2_en": "",
               "col3_pt": "336",
-              "col3_en": "",
-              "col4_pt": "15A (2.5 kW)",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "15A (2.5 kW)"
             },
             {
               "col1_pt": "Dimmers",
-              "col1_en": "",
               "col2_pt": "Strand LD90",
-              "col2_en": "",
               "col3_pt": "24",
-              "col3_en": "",
-              "col4_pt": "25A (5.0 kW)",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "25A (5.0 kW)"
             },
             {
               "col1_pt": "Controlo",
               "col1_en": "Control",
               "col2_pt": "grandMA3 light",
-              "col2_en": "",
+              "url": "https://www.malighting.com/product/grandma3-light-4010502/",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Modo 2 e Modo 3",
-              "col4_en": "Mode 2 and Mode 3",
-              "url": "https://www.malighting.com/product/grandma3-light-4010502/"
+              "col4_en": "Mode 2 and Mode 3"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "3.5. Equipamento Eletrificado <em>Electrified Equipment</em>",
           "blockLabel": "3.5. Equipamento Eletrificado Electrified Equipment"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 3.5. Equipamento Eletrificado Electrified Equipment",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Qtd. Qty | Col 3: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Calhas Eletrificadas",
               "col1_en": "Portable Connector Strips",
               "col2_pt": "7",
-              "col2_en": "",
-              "col3_pt": "16 circ. 15A + 3 circ. 25A",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "16 circ. 15A + 3 circ. 25A"
             },
             {
               "col1_pt": "Torres de Iluminação",
               "col1_en": "Lighting Towers",
               "col2_pt": "10",
-              "col2_en": "",
-              "col3_pt": "6 circ. 15A; 3 m",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "6 circ. 15A; 3 m"
             },
             {
               "col1_pt": "Torres de Iluminação",
               "col1_en": "Lighting Towers",
               "col2_pt": "2",
-              "col2_en": "",
-              "col3_pt": "6 circ. 15A; 2 m",
-              "col3_en": "",
-              "url": ""
+              "col3_pt": "6 circ. 15A; 2 m"
             }
           ]
         }
-      ],
-      "titleLabel": "3. Iluminação e Efeitos Lighting and Effects"
+      ]
     },
     {
-      "id": "som",
-      "title": "4. Som <em>Sound</em>",
+      "titleLabel": "4. Som Sound",
       "blocks": [
         {
-          "neutral": true,
-          "items": [
-            {
-              "html": "<strong>Protocolo</strong>: Dante / AES50 / AES3 / Analog<span class=\"en-inline\">Protocol</span>",
-              "class": "",
-              "pt": "Protocolo: Dante / AES50 / AES3 / Analog",
-              "en": "Protocol"
-            },
-            {
-              "html": "<strong>Linhas de Rede</strong>: 4<span class=\"en-inline\">Network lines</span>",
-              "class": "",
-              "pt": "Linhas de Rede: 4",
-              "en": "Network lines"
-            }
-          ],
-          "title": "Distribuição de Sinal e Rede <em>Signal and Network Distribution</em>",
-          "type": "info_card",
           "blockLabel": "Distribuição de Sinal e Rede Signal and Network Distribution"
         },
         {
-          "type": "figure",
-          "src": "imagens/plateia-boca-cena.jpg",
-          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/plateia-boca-cena.jpg)"
         },
         {
-          "type": "subchapter",
-          "title": "4.1. PA <em>P.A. System</em>",
           "blockLabel": "4.1. PA P.A. System"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.1. PA P.A. System",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "FOH",
-              "col1_en": "",
               "col2_pt": "d&b 24S",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/24s/",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/24s/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "FOH",
-              "col1_en": "",
               "col2_pt": "d&b 24S-D",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/24s-d/",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "Cluster Central",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/24s-d/"
+              "col4_pt": "Cluster Central"
             },
             {
               "col1_pt": "FOH",
-              "col1_en": "",
               "col2_pt": "d&b B6",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/y-series/b6-sub/",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Subwoofer",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/y-series/b6-sub/"
+              "col4_pt": "Subwoofer"
             },
             {
               "col1_pt": "Delays",
-              "col1_en": "",
               "col2_pt": "d&b 8S",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/8s/",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/8s/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Balcão",
               "col1_en": "Balcony Fill",
               "col2_pt": "d&b 8S",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/8s/",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/8s/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Front Fill",
-              "col1_en": "",
               "col2_pt": "d&b 44S",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/44s/",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/xs-series/44s/"
+              "col4_pt": "—"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.2. Monição <em>Stage Monitor System</em>",
           "blockLabel": "4.2. Monição Stage Monitor System"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.2. Monição Stage Monitor System",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Monitores de Palco",
               "col1_en": "Stage Monitors",
               "col2_pt": "d&b MAX2",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/series/monitors/max2/",
               "col3_pt": "12",
-              "col3_en": "",
-              "col4_pt": "15’’",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/series/monitors/max2/"
+              "col4_pt": "15’’"
             },
             {
               "col1_pt": "Amplificação",
               "col1_en": "Monitor Amplification",
               "col2_pt": "d&b 40D",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/amplifiers/40d/",
               "col3_pt": "3",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dbaudio.com/global/en/products/amplifiers/40d/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Sistema In-Ear",
               "col1_en": "In-Ear System",
               "col2_pt": "Shure P6HW",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-GB/products/accessories/p6hw?variant=P6HW",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Com cabo",
-              "col4_en": "Wired",
-              "url": "https://www.shure.com/en-GB/products/accessories/p6hw?variant=P6HW"
+              "col4_en": "Wired"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "d&b Z5020",
-              "col2_en": "",
+              "url": "https://www.dbaudio.com/global/en/products/accessories/z5020/",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Suspensão vertical",
-              "col4_en": "suspension",
-              "url": "https://www.dbaudio.com/global/en/products/accessories/z5020/"
+              "col4_en": "suspension"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.3. Outras Colunas <em>Other Speakers</em>",
           "blockLabel": "4.3. Outras Colunas Other Speakers"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.3. Outras Colunas Other Speakers",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Full Range",
-              "col1_en": "",
               "col2_pt": "Turbosound TQ-440",
-              "col2_en": "",
+              "url": "https://www.fullcompass.com/common/files/2223-TQ440SPDataSheet.pdf?srsltid=AY6E963HVUDBhBtn1OTebvjParkxNbPQDKgoT2obhUtVVuYwnv9qcmaD",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.fullcompass.com/common/files/2223-TQ440SPDataSheet.pdf?srsltid=AY6E963HVUDBhBtn1OTebvjParkxNbPQDKgoT2obhUtVVuYwnv9qcmaD"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Subwoofer",
-              "col1_en": "",
               "col2_pt": "Turbosound TQ-425",
-              "col2_en": "",
+              "url": "https://www.fullcompass.com/common/files/2222-TQ425DataSheet.pdf?srsltid=AY6E962orR1Nfb7TomfGZpiVNWru00R8OPN43USNkbJdJ_dU7VBhi9dR",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.fullcompass.com/common/files/2222-TQ425DataSheet.pdf?srsltid=AY6E962orR1Nfb7TomfGZpiVNWru00R8OPN43USNkbJdJ_dU7VBhi9dR"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Colunas Passivas",
               "col1_en": "Passive Speakers",
               "col2_pt": "Turbosound TCS-59",
-              "col2_en": "",
+              "url": "https://warehousesound.com/r/turbosoundTCS59.pdf",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Suspensão",
-              "col4_en": "Suspension",
-              "url": "https://warehousesound.com/r/turbosoundTCS59.pdf"
+              "col4_en": "Suspension"
             },
             {
               "col1_pt": "Monitores Ativos",
               "col1_en": "Active Monitors",
               "col2_pt": "Alesis M1 Active 520",
-              "col2_en": "",
+              "url": "http://alesis.com/products/view/m1active-520.html",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "http://alesis.com/products/view/m1active-520.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Tripés",
               "col1_en": "Tripods",
               "col2_pt": "Turbosound",
-              "col2_en": "",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Acessórios",
-              "col4_en": "Accessories",
-              "url": ""
+              "col4_en": "Accessories"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.4. Controlo <em>Control</em>",
           "blockLabel": "4.4. Controlo Control"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.4. Controlo Control",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Sistema de Mistura",
               "col1_en": "Mixing System",
               "col2_pt": "Yamaha Rivage PM7",
-              "col2_en": "",
+              "url": "https://pt.yamaha.com/pt/business/audio/products/mixers/rivage-pm/",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "2x RI/O 3224-D2 | Dante | 96 kHz",
-              "col4_en": "",
-              "url": "https://pt.yamaha.com/pt/business/audio/products/mixers/rivage-pm/"
+              "col4_pt": "2x RI/O 3224-D2 | Dante | 96 kHz"
             },
             {
               "col1_pt": "Monitores de Referência",
               "col1_en": "Control Room Monitors",
               "col2_pt": "Yamaha MSP10",
-              "col2_en": "",
+              "url": "https://pt.yamaha.com/pt/business/audio/products/speakers/msp-studio-series/",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Régie",
-              "col4_en": "Control room",
-              "url": "https://pt.yamaha.com/pt/business/audio/products/speakers/msp-studio-series/"
+              "col4_en": "Control room"
             },
             {
               "col1_pt": "Clock",
-              "col1_en": "",
               "col2_pt": "Mutec MC-3",
-              "col2_en": "",
+              "url": "https://www.mutec-net.com/product_mc-3-plus-usb.php",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.mutec-net.com/product_mc-3-plus-usb.php"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Processador de Delay",
               "col1_en": "Processor",
               "col2_pt": "TC Electronic D-Two",
-              "col2_en": "",
+              "url": "https://liveline.be/wa_files/tc_electronic_d-two_manual_english.pdf",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://liveline.be/wa_files/tc_electronic_d-two_manual_english.pdf"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Processador de Efeitos",
               "col1_en": "Effects Processor",
               "col2_pt": "Lexicon 300",
-              "col2_en": "",
+              "url": "https://lexiconpro.com/pt/products/mx300",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://lexiconpro.com/pt/products/mx300"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Reprodução / Gravação",
               "col1_en": "Playback / Recording",
               "col2_pt": "Denon DN-D4500mk2",
-              "col2_en": "",
+              "url": "https://warehousesound.com/r/denonDND4500MK2manual.pdf",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://warehousesound.com/r/denonDND4500MK2manual.pdf"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Reprodução / Gravação",
               "col1_en": "Playback / Recording",
               "col2_pt": "Focusrite RedNet TNX",
-              "col2_en": "",
+              "url": "https://eu.focusrite.com/products/rednet-tnx?_gl=1*uyoza5*_up*MQ..*_ga*MTUzODIxNjcxMS4xNzk2OTI3MzUz*_ga_1S9T2JGT6Z*czE3OTY5MjczNTMkbzEkZzAkdDE3OTY5MjczNTMkajYwJGwwJGg3OTQyNTkwNTc.",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://eu.focusrite.com/products/rednet-tnx?_gl=1*uyoza5*_up*MQ..*_ga*MTUzODIxNjcxMS4xNzk2OTI3MzUz*_ga_1S9T2JGT6Z*czE3OTY5MjczNTMkbzEkZzAkdDE3OTY5MjczNTMkajYwJGwwJGg3OTQyNTkwNTc."
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Reprodução",
               "col1_en": "Cue Playback",
               "col2_pt": "MacBook Pro 16-inch, 2023",
-              "col2_en": "",
+              "url": "https://support.apple.com/en-us/117737",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "QLab 5 Áudio + Vídeo",
-              "col4_en": "",
-              "url": "https://support.apple.com/en-us/117737"
+              "col4_pt": "QLab 5 Áudio + Vídeo"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.5. Microfones <em>Microphones</em>",
           "blockLabel": "4.5. Microfones Microphones"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.5. Microfones Microphones",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "AKG D112",
-              "col2_en": "",
+              "url": "https://www.akg.com/D112MkII.html",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.akg.com/D112MkII.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Sennheiser e904",
-              "col2_en": "",
+              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "c/ pinça",
-              "col4_en": "w/ clip",
-              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/e-904/e-904-500200?srsltid=AY6E961sCzLSsOiLTEzU3weYxlgWdEMomy4ZLg1n--mDF31aPpvekU1e"
+              "col4_en": "w/ clip"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Sennheiser MD 421-II",
-              "col2_en": "",
+              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/md-421-ii/md-421-ii-000984?srsltid=AY6E9621t-prVU3m2lfehAJVqj88e31gpz0ojNDjZYB8az1LamDZKfYc"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Shure SM58",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm58?variant=SM58-LC",
               "col3_pt": "11",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm58?variant=SM58-LC"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Shure SM57",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm57?variant=SM57-LC",
               "col3_pt": "9",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm57?variant=SM57-LC"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Shure Beta 58A",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_58a?variant=Beta%252058A",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_58a?variant=Beta%252058A"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Shure Beta 57A",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_57a?variant=Beta%252057A",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_57a?variant=Beta%252057A"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Dinâmicos",
               "col1_en": "Dynamic",
               "col2_pt": "Shure Beta 52A",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_52a?variant=Beta%252052A",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_52a?variant=Beta%252052A"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "AKG C419-L",
-              "col2_en": "",
+              "url": "https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://omnison.com/en/product/akg-c419-condenser-clip-on-microphone/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "DPA 4023",
-              "col2_en": "",
+              "url": "https://micpedia.com/microphone/dpa-microphones-4023/",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://micpedia.com/microphone/dpa-microphones-4023/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "DPA 4099",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/instrument/4099?variant=29",
               "col3_pt": "10",
-              "col3_en": "",
               "col4_pt": "Adaptadores DAD6001",
-              "col4_en": "adapters",
-              "url": "https://www.dpamicrophones.com/microphones/instrument/4099?variant=29"
+              "col4_en": "adapters"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "Neumann KM 184",
-              "col2_en": "",
+              "url": "https://www.neumann.com/pt-br/products/microphones/km-184-series-180",
               "col3_pt": "10",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.neumann.com/pt-br/products/microphones/km-184-series-180"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "Neumann KMS 104",
-              "col2_en": "",
+              "url": "https://www.neumann.com/pt-br/products/microphones/kms-104-13e77994",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.neumann.com/pt-br/products/microphones/kms-104-13e77994"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "Neumann TLM 102",
-              "col2_en": "",
+              "url": "https://www.neumann.com/pt-br/products/microphones/tlm-102",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Diafragma Grande",
-              "col4_en": "Large-Diaphragm",
-              "url": "https://www.neumann.com/pt-br/products/microphones/tlm-102"
+              "col4_en": "Large-Diaphragm"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "Schoeps Stereo Set CMC 6 U",
-              "col2_en": "",
+              "url": "https://schoeps.de/en/products/stereo/sets/stereo-set-cmc-6.html",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Cápsula MK 21 (Matched Pair)",
-              "col4_en": "Capsule",
-              "url": "https://schoeps.de/en/products/stereo/sets/stereo-set-cmc-6.html"
+              "col4_en": "Capsule"
             },
             {
               "col1_pt": "Condensadores",
               "col1_en": "Condensers",
               "col2_pt": "Shure SM87A",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm87a",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/sm87a"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Modulares",
               "col1_en": "Modular",
               "col2_pt": "AKG SE 300 B",
-              "col2_en": "",
+              "url": "https://micpedia.com/microphone/akg-se-300-b/",
               "col3_pt": "12",
-              "col3_en": "",
               "col4_pt": "Corpos",
-              "col4_en": "Powering modules",
-              "url": "https://micpedia.com/microphone/akg-se-300-b/"
+              "col4_en": "Powering modules"
             },
             {
               "col1_pt": "Modulares",
               "col1_en": "Modular",
               "col2_pt": "AKG CK91",
-              "col2_en": "",
+              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf",
               "col3_pt": "8",
-              "col3_en": "",
               "col4_pt": "Cápsula cardioide",
-              "col4_en": "Cardioid capsule",
-              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf"
+              "col4_en": "Cardioid capsule"
             },
             {
               "col1_pt": "Modulares",
               "col1_en": "Modular",
               "col2_pt": "AKG CK93",
-              "col2_en": "",
+              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf",
               "col3_pt": "6",
-              "col3_en": "",
               "col4_pt": "Cápsula hipercardioide",
-              "col4_en": "Hypercardioid capsule",
-              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf"
+              "col4_en": "Hypercardioid capsule"
             },
             {
               "col1_pt": "Modulares",
               "col1_en": "Modular",
               "col2_pt": "AKG CK98",
-              "col2_en": "",
+              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Cápsula Shotgun",
-              "col4_en": "capsule",
-              "url": "https://au.akg.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw29f557ef/pdfs/AKG_CK91_CK92_CK93_CK94_CK98_Manual.pdf"
+              "col4_en": "capsule"
             },
             {
               "col1_pt": "Superfície / Boundary",
               "col1_en": "Boundary Microphones",
               "col2_pt": "AKG C547BL",
-              "col2_en": "",
+              "url": "https://www.akg.com/C547BL.html",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.akg.com/C547BL.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Superfície / Boundary",
               "col1_en": "Boundary Microphones",
               "col2_pt": "AKG C562BL",
-              "col2_en": "",
+              "url": "https://www.akg.com/C562CM.html",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.akg.com/C562CM.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Superfície / Boundary",
               "col1_en": "Boundary Microphones",
               "col2_pt": "AKG PCC-160",
-              "col2_en": "",
+              "url": "https://www.akg.com/PCC160.html",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.akg.com/PCC160.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Superfície / Boundary",
               "col1_en": "Boundary Microphones",
               "col2_pt": "Shure Beta 91A",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_91a?variant=Beta%252091A",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones/beta_91a?variant=Beta%252091A"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Mão com Interruptor",
               "col1_en": "Switched Handheld",
               "col2_pt": "Audio-Technica PRO 31",
-              "col2_en": "",
+              "url": "https://www.audio-technica.com/pt-br/pro-31",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.audio-technica.com/pt-br/pro-31"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Mão com Interruptor",
               "col1_en": "Switched Handheld",
               "col2_pt": "Shure Prologue 14L",
-              "col2_en": "",
+              "url": "https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://content-files.shure.com/publications/userGuide/en/prologue-14h-14l-user-guide.pdf"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Mão com Interruptor",
               "col1_en": "Switched Handheld",
               "col2_pt": "Sony F-V610",
-              "col2_en": "",
+              "url": "https://audio.manualsonline.com/manuals/mfg/sony/fv610.html",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://audio.manualsonline.com/manuals/mfg/sony/fv610.html"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Mão com Interruptor",
               "col1_en": "Switched Handheld",
               "col2_pt": "Sony F-V820",
-              "col2_en": "",
+              "url": "https://sony.manymanuals-pt.com/microphone-accessories/fv-820/user-manual-9210",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://sony.manymanuals-pt.com/microphone-accessories/fv-820/user-manual-9210"
+              "col4_pt": "—"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.6. Sistemas Sem Fios <em>Wireless Systems</em>",
           "blockLabel": "4.6. Sistemas Sem Fios Wireless Systems"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.6. Sistemas Sem Fios Wireless Systems",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Gestão de Espetro",
               "col1_en": "Spectrum Management",
               "col2_pt": "Shure AXT600",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-EU/products/accessories/axt600?variant=AXT600",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Gestor de Espetro",
-              "col4_en": "Spectrum Manager",
-              "url": "https://www.shure.com/en-EU/products/accessories/axt600?variant=AXT600"
+              "col4_en": "Spectrum Manager"
             },
             {
               "col1_pt": "Gestão de Espetro",
               "col1_en": "Spectrum Management",
               "col2_pt": "Shure AXT630",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-EU/products/accessories/axt630?variant=AXT630",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Distribuidor de antena",
-              "col4_en": "Antenna distribution",
-              "url": "https://www.shure.com/en-EU/products/accessories/axt630?variant=AXT630"
+              "col4_en": "Antenna distribution"
             },
             {
               "col1_pt": "Gestão de Espetro",
               "col1_en": "Spectrum Management",
               "col2_pt": "Shure AD610",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-EU/products/accessories/ad610?variant=AD610-IN",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Ponto de acesso ShowLink",
-              "col4_en": "access point",
-              "url": "https://www.shure.com/en-EU/products/accessories/ad610?variant=AD610-IN"
+              "col4_en": "access point"
             },
             {
               "col1_pt": "Antenas",
               "col1_en": "Antennas",
               "col2_pt": "Shure UA860SWB",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-EU/products/accessories/ua860swb?variant=UA860SWB",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Omnidirecional",
-              "col4_en": "Omnidirectional",
-              "url": "https://www.shure.com/en-EU/products/accessories/ua860swb?variant=UA860SWB"
+              "col4_en": "Omnidirectional"
             },
             {
               "col1_pt": "Antenas",
               "col1_en": "Antennas",
               "col2_pt": "Shure UA874",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/acessorios/ua874?variant=UA874US",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Direcional",
-              "col4_en": "Directional",
-              "url": "https://www.shure.com/pt-BR/produtos/acessorios/ua874?variant=UA874US"
+              "col4_en": "Directional"
             },
             {
               "col1_pt": "Recetores",
               "col1_en": "Receivers",
               "col2_pt": "Shure AD4D",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad4d?variant=AD4DA%253D-A",
               "col3_pt": "7",
-              "col3_en": "",
               "col4_pt": "Duplo canal (14 canais)",
-              "col4_en": "Dual-channel (14 ch)",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad4d?variant=AD4DA%253D-A"
+              "col4_en": "Dual-channel (14 ch)"
             },
             {
               "col1_pt": "Recetores",
               "col1_en": "Receivers",
               "col2_pt": "Shure AD4Q",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad4q?variant=AD4QA%253D-A",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Quádruplo canal (4 canais)",
-              "col4_en": "Quad-channel (4 ch)",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad4q?variant=AD4QA%253D-A"
+              "col4_en": "Quad-channel (4 ch)"
             },
             {
               "col1_pt": "Emissores de Corpo",
               "col1_en": "Bodypack Transmitters",
               "col2_pt": "Shure ADX1",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx1?variant=ADX1%253D-G55",
               "col3_pt": "14",
-              "col3_en": "",
-              "col4_pt": "Bodypack",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx1?variant=ADX1%253D-G55"
+              "col4_pt": "Bodypack"
             },
             {
               "col1_pt": "Emissores de Corpo",
               "col1_en": "Bodypack Transmitters",
               "col2_pt": "Shure ADX1M",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx1m?variant=ADX1M%253D-G55",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Micro bodypack",
-              "col4_en": "",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx1m?variant=ADX1M%253D-G55"
+              "col4_pt": "Micro bodypack"
             },
             {
               "col1_pt": "Emissores de Mão",
               "col1_en": "Handheld & Plug-on",
               "col2_pt": "Shure ADX2",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx2_sm58?variant=ADX2%252FSM58%253D-G55",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Emissor de mão",
-              "col4_en": "Handheld transmitter",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/adx2_sm58?variant=ADX2%252FSM58%253D-G55"
+              "col4_en": "Handheld transmitter"
             },
             {
               "col1_pt": "Emissores de Mão",
               "col1_en": "Handheld & Plug-on",
               "col2_pt": "Shure AD3",
-              "col2_en": "",
+              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad3?variant=AD3%253D-G55",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Emissor plug-on",
-              "col4_en": "Plug-on transmitter",
-              "url": "https://www.shure.com/pt-BR/produtos/microfones-sem-fio/axient_digital/ad3?variant=AD3%253D-G55"
+              "col4_en": "Plug-on transmitter"
             },
             {
               "col1_pt": "Emissores de Mão",
               "col1_en": "Handheld & Plug-on",
               "col2_pt": "Shure KSM9",
-              "col2_en": "",
+              "url": "https://www.shure.com/en-EU/products/microphones/ksm9?variant=KSM9%252FSL",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Cápsula de voz",
-              "col4_en": "Vocal capsule",
-              "url": "https://www.shure.com/en-EU/products/microphones/ksm9?variant=KSM9%252FSL"
+              "col4_en": "Vocal capsule"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "DPA 4061",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Bege / Beige, ficha LEMO3 / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32"
+              "col4_pt": "Bege / Beige, ficha LEMO3 / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "DPA 4061",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Preto / Black, ficha LEMO3 / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32"
+              "col4_pt": "Preto / Black, ficha LEMO3 / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "DPA 4061",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Bege / Beige, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32"
+              "col4_pt": "Bege / Beige, ficha TA4F / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "DPA 4061",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "Preto / Black, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/lavalier/4060?variant=32"
+              "col4_pt": "Preto / Black, ficha TA4F / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "Sennheiser MKE 2-EW Gold",
-              "col2_en": "",
+              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-beige-open-end-004738",
               "col3_pt": "3",
-              "col3_en": "",
-              "col4_pt": "Bege / Beige, ficha LEMO3 / connector",
-              "col4_en": "",
-              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-beige-open-end-004738"
+              "col4_pt": "Bege / Beige, ficha LEMO3 / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "Sennheiser MKE 2-EW Gold",
-              "col2_en": "",
+              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-beige-open-end-004738",
               "col3_pt": "8",
-              "col3_en": "",
-              "col4_pt": "Bege / Beige, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-beige-open-end-004738"
+              "col4_pt": "Bege / Beige, ficha TA4F / connector"
             },
             {
               "col1_pt": "Microfones de Lapela",
               "col1_en": "Lavalier Microphones",
               "col2_pt": "Sennheiser MKE 2-EW Gold",
-              "col2_en": "",
+              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-black-open-end-004735",
               "col3_pt": "8",
-              "col3_en": "",
-              "col4_pt": "Preto / Black, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.sennheiser.com/pt-br/catalog/products/microfone/mke-2/mke-2-black-open-end-004735"
+              "col4_pt": "Preto / Black, ficha TA4F / connector"
             },
             {
               "col1_pt": "Microfones Headset",
               "col1_en": "Headset Microphones",
               "col2_pt": "DPA 4066",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/headset-and-earset/4066/",
               "col3_pt": "5",
-              "col3_en": "",
-              "col4_pt": "Bege / Beije, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/headset-and-earset/4066/"
+              "col4_pt": "Bege / Beije, ficha TA4F / connector"
             },
             {
               "col1_pt": "Microfones Headset",
               "col1_en": "Headset Microphones",
               "col2_pt": "DPA 4066",
-              "col2_en": "",
+              "url": "https://www.dpamicrophones.com/microphones/headset-and-earset/4066/",
               "col3_pt": "9",
-              "col3_en": "",
-              "col4_pt": "Preto / Black, ficha TA4F / connector",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/microphones/headset-and-earset/4066/"
+              "col4_pt": "Preto / Black, ficha TA4F / connector"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.7. DI Boxes",
           "blockLabel": "4.7. DI Boxes"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.7. DI Boxes",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "BSS AR-133",
-              "col2_en": "",
+              "url": "https://bssaudio.com/pt/products/ar-133",
               "col3_pt": "6",
-              "col3_en": "",
-              "col4_pt": "Mono",
-              "col4_en": "",
-              "url": "https://bssaudio.com/pt/products/ar-133"
+              "col4_pt": "Mono"
             },
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "Klark Teknik DN100",
-              "col2_en": "",
+              "url": "https://www.klarkteknik.com/en/products/0809-AAF",
               "col3_pt": "10",
-              "col3_en": "",
-              "col4_pt": "Mono",
-              "col4_en": "",
-              "url": "https://www.klarkteknik.com/en/products/0809-AAF"
+              "col4_pt": "Mono"
             },
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "Klark Teknik DN200",
-              "col2_en": "",
+              "url": "https://www.klarkteknik.com/en/products/0809-AAG",
               "col3_pt": "6",
-              "col3_en": "",
               "col4_pt": "2 canais (estéreo)",
-              "col4_en": "2-channel / stereo",
-              "url": "https://www.klarkteknik.com/en/products/0809-AAG"
+              "col4_en": "2-channel / stereo"
             },
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "Radial PZ-DI",
-              "col2_en": "",
+              "url": "https://www.radialeng.com/product/pz-di",
               "col3_pt": "3",
-              "col3_en": "",
-              "col4_pt": "Piezo",
-              "col4_en": "",
-              "url": "https://www.radialeng.com/product/pz-di"
+              "col4_pt": "Piezo"
             },
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "Radial ProAV2",
-              "col2_en": "",
+              "url": "https://www.radialeng.com/product/proav2",
               "col3_pt": "3",
-              "col3_en": "",
               "col4_pt": "Estéreo",
-              "col4_en": "Stereo",
-              "url": "https://www.radialeng.com/product/proav2"
+              "col4_en": "Stereo"
             },
             {
               "col1_pt": "DI Ativa",
               "col1_en": "Active DI",
               "col2_pt": "Radial USB-Pro",
-              "col2_en": "",
+              "url": "https://www.radialeng.com/product/usb-pro",
               "col3_pt": "3",
-              "col3_en": "",
               "col4_pt": "Áudio USB 24-bit",
-              "col4_en": "24-bit USB audio",
-              "url": "https://www.radialeng.com/product/usb-pro"
+              "col4_en": "24-bit USB audio"
             },
             {
               "col1_pt": "DI Passiva",
               "col1_en": "Passive DI",
               "col2_pt": "EMO E525",
-              "col2_en": "",
+              "url": "https://www.canford.co.uk/Products/20-032_EMO-E525-DI-BOX-Passive-2-channel-with-earth-lift",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Dupla (2 canais)",
-              "col4_en": "Dual (2-channel)",
-              "url": "https://www.canford.co.uk/Products/20-032_EMO-E525-DI-BOX-Passive-2-channel-with-earth-lift"
+              "col4_en": "Dual (2-channel)"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "4.8. Tripés e Acessórios de Microfone <em>Microphone Stands &amp; Accessories</em>",
           "blockLabel": "4.8. Tripés e Acessórios de Microfone Microphone Stands & Accessories"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo / Descrição <em>Model / Description</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 4.8. Tripés e Acessórios de Microfone Microphone Stands & Accessories",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo / Descrição Model / Description | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Tripés",
@@ -3196,10 +1909,7 @@
               "col2_pt": "Grandes",
               "col2_en": "Tall boom stands",
               "col3_pt": "25",
-              "col3_en": "",
-              "col4_pt": "1,00 m – 2,00 m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "1,00 m – 2,00 m"
             },
             {
               "col1_pt": "Tripés",
@@ -3207,10 +1917,7 @@
               "col2_pt": "Pequenos",
               "col2_en": "Short boom stands",
               "col3_pt": "18",
-              "col3_en": "",
-              "col4_pt": "0,50 m – 1,00 m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "0,50 m – 1,00 m"
             },
             {
               "col1_pt": "Tripés",
@@ -3218,10 +1925,7 @@
               "col2_pt": "Base redonda",
               "col2_en": "Round base",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "1,00 m – 2,00 m",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "1,00 m – 2,00 m"
             },
             {
               "col1_pt": "Tripés",
@@ -3229,65 +1933,52 @@
               "col2_pt": "Bombo",
               "col2_en": "Kick drum stand",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Pinça para bateria DC4099",
               "col2_en": "Drum clip",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/d-clip/",
               "col3_pt": "7",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/d-clip/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Cinta de velcro UC4099",
               "col2_en": "hook-and-loop strap",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/u-clip/",
               "col3_pt": "6",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/u-clip/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Pinça para sopros STC4099",
               "col2_en": "Woodwind / Brass clip",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/stc4099/",
               "col3_pt": "5",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/stc4099/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Pinça para violoncelo CC4099",
               "col2_en": "Cello clip",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/c-clip/",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/c-clip/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Pinça para guitarra GC4099",
               "col2_en": "Guitar clip",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/gc4099/",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/gc4099/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
@@ -3295,713 +1986,454 @@
               "col2_pt": "Suporte guitarra haste pequena",
               "col2_en": "Guitar mount short",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": ""
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios DPA",
               "col1_en": "Accessories",
               "col2_pt": "Pinça para contrabaixo BC4099",
               "col2_en": "Double bass clip",
+              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/bc4099/",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.dpamicrophones.com/accessories/instrument-clips/bc4099/"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "Neumann EA 2114 A MT",
-              "col2_en": "",
+              "url": "https://www.neumann.com/pt-br/products/microphone-accessories/ea-2124-a-mt-",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Suspensão elástica",
-              "col4_en": "Elastic suspension",
-              "url": "https://www.neumann.com/pt-br/products/microphone-accessories/ea-2124-a-mt-"
+              "col4_en": "Elastic suspension"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "Neumann MF 3",
-              "col2_en": "",
+              "url": "https://www.neumann.com/en-us/products/microphone-accessories/mf-3",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Base de mesa",
-              "col4_en": "Table stand",
-              "url": "https://www.neumann.com/en-us/products/microphone-accessories/mf-3"
+              "col4_en": "Table stand"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "Neumann DS 120",
-              "col2_en": "",
+              "url": "https://www.neumann.com/en-us/products/microphone-accessories/ds-120",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Barra estéreo",
-              "col4_en": "Stereo mounting bar",
-              "url": "https://www.neumann.com/en-us/products/microphone-accessories/ds-120"
+              "col4_en": "Stereo mounting bar"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "LP 592A-X",
-              "col2_en": "",
+              "url": "https://www.lpmusic.com/products/lp592a-x-claw-with-mic-mount/",
               "col3_pt": "3",
-              "col3_en": "",
               "col4_pt": "Pinça com suporte para microfone",
-              "col4_en": "Claw with Mic Mount",
-              "url": "https://www.lpmusic.com/products/lp592a-x-claw-with-mic-mount/"
+              "col4_en": "Claw with Mic Mount"
             },
             {
               "col1_pt": "Acessórios",
               "col1_en": "Accessories",
               "col2_pt": "AKG ST45",
-              "col2_en": "",
               "col3_pt": "5",
-              "col3_en": "",
               "col4_pt": "Base de mesa",
-              "col4_en": "Table stand",
-              "url": ""
+              "col4_en": "Table stand"
             }
           ]
         }
-      ],
-      "titleLabel": "4. Som Sound"
+      ]
     },
     {
-      "id": "video",
-      "title": "5. Vídeo <em>Video</em>",
+      "titleLabel": "5. Vídeo Video",
       "blocks": [
         {
-          "type": "figure",
-          "src": "imagens/cabine-projecao.jpg",
-          "alt": "Antiga cabine de projeção cinematográfica do São Luiz Teatro Municipal",
-          "caption": "© Estelle Valente",
           "blockLabel": "Fotografia (imagens/cabine-projecao.jpg)"
         },
         {
-          "type": "shared_badge",
-          "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em><strong>Note:</strong> Shared Venue Equipment</em>",
           "blockLabel": "Nota: Equipamento comum aos auditórios"
         },
         {
-          "type": "subchapter",
-          "title": "5.1. Projetores e Lentes <em>Projectors &amp; Lenses</em>",
           "blockLabel": "5.1. Projetores e Lentes Projectors & Lenses"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Marca <em>Brand</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 5.1. Projetores e Lentes Projectors & Lenses",
           "colunasGuia": "Col 1: Marca Brand | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Epson",
-              "col1_en": "",
               "col2_pt": "Epson EB-L1755U",
-              "col2_en": "",
+              "url": "https://www.epson.pt/pt_PT/produtos/projector/profissional/eb-l1755u/p/22344",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Projetor Laser 15.000 ANSI Lumens",
-              "col4_en": "Projector",
-              "url": "https://www.epson.pt/pt_PT/produtos/projector/profissional/eb-l1755u/p/22344"
+              "col4_en": "Projector"
             },
             {
               "col1_pt": "Epson",
-              "col1_en": "",
               "col2_pt": "Epson ELPM15",
-              "col2_en": "",
+              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/lens---elplm15---mid-throw---eb-pu-series/p/22183",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Lente 1,57–2,56:1",
-              "col4_en": "Lens Throw ratio",
-              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/lens---elplm15---mid-throw---eb-pu-series/p/22183"
+              "col4_en": "Lens Throw ratio"
             },
             {
               "col1_pt": "Epson",
-              "col1_en": "",
               "col2_pt": "Epson ELPLU03",
-              "col2_en": "",
+              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Lente 0,48–0,57:1",
-              "col4_en": "Lens Throw ratio",
-              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/lens---elplu03s---short-throw-off-axis-1---eb-pu-series/p/28974"
+              "col4_en": "Lens Throw ratio"
             },
             {
               "col1_pt": "Epson",
-              "col1_en": "",
               "col2_pt": "Epson ELPMB59",
-              "col2_en": "",
+              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/stacking-frame---elpmb59---eb-pu2200-series-%28evo%29/p/28202",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Acessório Stacking frame",
-              "col4_en": "Accessory",
-              "url": "https://www.epson.pt/pt_PT/produtos/op%C3%A7%C3%B5es/acess%C3%B3rios-de-projetores/stacking-frame---elpmb59---eb-pu2200-series-%28evo%29/p/28202"
+              "col4_en": "Accessory"
             },
             {
               "col1_pt": "Panasonic",
-              "col1_en": "",
               "col2_pt": "PT-MZ670",
-              "col2_en": "",
+              "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT-MZ670series_G3_2.pdf",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Projetor Laser 6.000 ANSI Lumens",
-              "col4_en": "Projector",
-              "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/PT-MZ670series_G3_2.pdf"
+              "col4_en": "Projector"
             },
             {
               "col1_pt": "Panasonic",
-              "col1_en": "",
               "col2_pt": "Panasonic ET-ELS20",
-              "col2_en": "",
+              "url": "https://eu.connect.panasonic.com/gb/en/projectors/et-els20",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Lente 1,70–2,80:1",
-              "col4_en": "Lens Throw ratio",
-              "url": "https://eu.connect.panasonic.com/gb/en/projectors/et-els20"
+              "col4_en": "Lens Throw ratio"
             },
             {
               "col1_pt": "Panasonic",
-              "col1_en": "",
               "col2_pt": "Panasonic ET-ELW21",
-              "col2_en": "",
+              "url": "https://eu.connect.panasonic.com/gb/en/projectors/et-elw21",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Lente 0,80:1",
-              "col4_en": "Lens Throw ratio",
-              "url": "https://eu.connect.panasonic.com/gb/en/projectors/et-elw21"
+              "col4_en": "Lens Throw ratio"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "5.2. Monitores <em>Monitors</em>",
           "blockLabel": "5.2. Monitores Monitors"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 5.2. Monitores Monitors",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Monitores de Grande Formato",
               "col1_en": "Large Format Displays",
               "col2_pt": "Samsung HG43ED690MB",
-              "col2_en": "",
+              "url": "https://www.samsung.com/ie/support/model/HG43ED690MBXXU/",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "LCD 43\" · Full HD (1920x1080) · c/ suporte de rodas",
-              "col4_en": "w/ rolling stand",
-              "url": "https://www.samsung.com/ie/support/model/HG43ED690MBXXU/"
+              "col4_en": "w/ rolling stand"
             },
             {
               "col1_pt": "Monitores de Referência",
               "col1_en": "Control Room Monitors",
               "col2_pt": "AG Neovo SX-17G",
-              "col2_en": "",
+              "url": "https://www.agneovo.com/global/products/sx-17g?srsltid=AY6E960KTTequVXFfTSC9X-VAYnkrIaNqlnxn5auHwQeSXnVXaT9Wl3Y",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "17\" · Entrada HDMI",
-              "col4_en": "input",
-              "url": "https://www.agneovo.com/global/products/sx-17g?srsltid=AY6E960KTTequVXFfTSC9X-VAYnkrIaNqlnxn5auHwQeSXnVXaT9Wl3Y"
+              "col4_en": "input"
             },
             {
               "col1_pt": "Monitores de Referência",
               "col1_en": "Control Room Monitors",
               "col2_pt": "AG Neovo SX-17P",
-              "col2_en": "",
+              "url": "https://csi.pl/wp-content/uploads/2019/01/SX_17P_DS_SX7P00_V030_20110101.pdf",
               "col3_pt": "6",
-              "col3_en": "",
               "col4_pt": "17\" · Entradas VGA + DVI",
-              "col4_en": "inputs",
-              "url": "https://csi.pl/wp-content/uploads/2019/01/SX_17P_DS_SX7P00_V030_20110101.pdf"
+              "col4_en": "inputs"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "5.3. Controlo e Distribuição de Sinal <em>Control &amp; Signal Distribution</em>",
           "blockLabel": "5.3. Controlo e Distribuição de Sinal Control & Signal Distribution"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 5.3. Controlo e Distribuição de Sinal Control & Signal Distribution",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Mistura e Streaming",
               "col1_en": "Switching & Streaming",
               "col2_pt": "Blackmagic ATEM Mini Pro",
-              "col2_en": "",
+              "url": "https://www.blackmagicdesign.com/pt/products/atemmini/techspecs/W-APS-14",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "4 IN / 2 OUT",
-              "col4_en": "",
-              "url": "https://www.blackmagicdesign.com/pt/products/atemmini/techspecs/W-APS-14"
+              "col4_pt": "4 IN / 2 OUT"
             },
             {
               "col1_pt": "Mistura e Streaming",
               "col1_en": "Switching & Streaming",
               "col2_pt": "Blackmagic ATEM Streaming Bridge",
-              "col2_en": "",
+              "url": "https://www.blackmagicdesign.com/pt/products/atemmini/techspecs/W-APS-16",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://www.blackmagicdesign.com/pt/products/atemmini/techspecs/W-APS-16"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Conversão de Sinal",
               "col1_en": "Signal Conversion",
               "col2_pt": "Blackmagic Micro Converter BiDirectional SDI/HDMI 3G",
-              "col2_en": "",
+              "url": "https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Bidirecional SDI ↔ HDMI até 1080p60",
-              "col4_en": "Bidirectional SDI ↔ HDMI up to 1080p60",
-              "url": "https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09"
+              "col4_en": "Bidirectional SDI ↔ HDMI up to 1080p60"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Lindy 4 Port HDMI 10.2G Splitter",
-              "col2_en": "",
+              "url": "https://www.lindy.eu/Audio-Video/4-Port-HDMI-18G-Splitter",
               "col3_pt": "4",
-              "col3_en": "",
               "col4_pt": "Distribuidor 1 entrada / 4 saídas",
-              "col4_en": "1-in / 4-out splitter",
-              "url": "https://www.lindy.eu/Audio-Video/4-Port-HDMI-18G-Splitter"
+              "col4_en": "1-in / 4-out splitter"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Cabo HDMI AOC 100m",
-              "col2_en": "",
+              "url": "https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m",
               "col3_pt": "2",
-              "col3_en": "",
-              "col4_pt": "HDMI 2.0 4K@60Hz 18 Gbps",
-              "col4_en": "",
-              "url": "https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m"
+              "col4_pt": "HDMI 2.0 4K@60Hz 18 Gbps"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Swissonic HDMI Cat Extender 80 4K",
-              "col2_en": "",
+              "url": "https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Extensor HDMI sobre Cat (até 80 m)",
-              "col4_en": "HDMI over Cat extender (up to 80 m)",
-              "url": "https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual"
+              "col4_en": "HDMI over Cat extender (up to 80 m)"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Atlona AT-UHD-EX-70C-TX",
-              "col2_en": "",
+              "url": "https://hallresearch.com/product/at-uhd-ex-70c-tx",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Transmissor HDMI → RJ45",
-              "col4_en": "transmitter",
-              "url": "https://hallresearch.com/product/at-uhd-ex-70c-tx"
+              "col4_en": "transmitter"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Atlona AT-UHD-EX-100CE-RX",
-              "col2_en": "",
+              "url": "https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Recetor RJ45 → HDMI",
-              "col4_en": "receiver",
-              "url": "https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u"
+              "col4_en": "receiver"
             },
             {
               "col1_pt": "Distribuição e Extensão HDMI",
               "col1_en": "HDMI Distribution & Extension",
               "col2_pt": "Lindy HDMI 4K Extender Premium C6 100m",
-              "col2_en": "",
+              "url": "https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Par emissor/recetor sobre Cat6 (até 100 m)",
-              "col4_en": "TX/RX kit over Cat6 (up to 100 m)",
-              "url": "https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender"
+              "col4_en": "TX/RX kit over Cat6 (up to 100 m)"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "5.4. LED Wall para Legendas <em>Subtitles LED Wall</em>",
           "blockLabel": "5.4. LED Wall para Legendas Subtitles LED Wall"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 5.4. LED Wall para Legendas Subtitles LED Wall",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Painéis",
               "col1_en": "Panels",
               "col2_pt": "Bigpixel Video LED RYV",
-              "col2_en": "",
+              "url": "https://bigpixel.pt/produto/video-led-p3-9mm-outdoor-serie-ryv-4cfa77ea",
               "col3_pt": "4",
-              "col3_en": "",
-              "col4_pt": "100x50 cm; P3,9 mm",
-              "col4_en": "",
-              "url": "https://bigpixel.pt/produto/video-led-p3-9mm-outdoor-serie-ryv-4cfa77ea"
+              "col4_pt": "100x50 cm; P3,9 mm"
             },
             {
               "col1_pt": "Processador",
               "col1_en": "Processor",
               "col2_pt": "NovaStar TB40",
-              "col2_en": "",
+              "url": "https://bigpixel.pt/produto/novastar-tb40",
               "col3_pt": "1",
-              "col3_en": "",
-              "col4_pt": "—",
-              "col4_en": "",
-              "url": "https://bigpixel.pt/produto/novastar-tb40"
+              "col4_pt": "—"
             },
             {
               "col1_pt": "Suporte de chão",
               "col1_en": "Ground support",
               "col2_pt": "Bigpixel",
-              "col2_en": "",
               "col3_pt": "2",
-              "col3_en": "",
               "col4_pt": "Suporte de chão para painéis LED",
-              "col4_en": "Ground support system for LED wall panels",
-              "url": ""
+              "col4_en": "Ground support system for LED wall panels"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "5.5. Ecrãs e Acessórios <em>Screens &amp; Accessories</em>",
           "blockLabel": "5.5. Ecrãs e Acessórios Screens & Accessories"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 5.5. Ecrãs e Acessórios Screens & Accessories",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Ecrã de Projeção",
               "col1_en": "Projection Screen",
               "col2_pt": "AV Stumpfl Fast-Fold",
-              "col2_en": "",
+              "url": "https://avstumpfl.com/en/projection-screens/mobile-projection-screens/monoblox/monoblox/",
               "col3_pt": "—",
-              "col3_en": "",
               "col4_pt": "5,00 m × 3,00 m · Cinzento claro (projeção frontal / retroprojeção)",
-              "col4_en": "Light grey (front / rear projection)",
-              "url": "https://avstumpfl.com/en/projection-screens/mobile-projection-screens/monoblox/monoblox/"
+              "col4_en": "Light grey (front / rear projection)"
             }
           ]
         }
-      ],
-      "titleLabel": "5. Vídeo Video"
+      ]
     },
     {
-      "id": "comunicacoes",
-      "title": "6. Comunicações <em>Communications</em>",
+      "titleLabel": "6. Comunicações Communications",
       "blocks": [
         {
-          "type": "subchapter",
-          "title": "6.1. Intercomunicação <em>Intercom System</em>",
           "blockLabel": "6.1. Intercomunicação Intercom System"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Modelo <em>Model</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 6.1. Intercomunicação Intercom System",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Modelo Model | Col 3: Qtd. Qty | Col 4: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Posto Direção de Cena",
               "col1_en": "Stage Manager Station",
               "col2_pt": "GreenGo Multichannel X",
-              "col2_en": "",
+              "url": "https://greengocom.com/products/mcx",
               "col3_pt": "1",
-              "col3_en": "",
               "col4_pt": "Estação em bastidor",
-              "col4_en": "rack-mount user station",
-              "url": "https://greengocom.com/products/mcx"
+              "col4_en": "rack-mount user station"
             },
             {
               "col1_pt": "Posto com Fios",
               "col1_en": "Wired Beltpack",
               "col2_pt": "GreenGo Beltpack X",
-              "col2_en": "",
+              "url": "https://greengocom.com/products/bpx",
               "col3_pt": "6",
-              "col3_en": "",
               "col4_pt": "Beltpack com fios + headset",
-              "col4_en": "Wired beltpack with headset",
-              "url": "https://greengocom.com/products/bpx"
+              "col4_en": "Wired beltpack with headset"
             },
             {
               "col1_pt": "Posto sem Fios",
               "col1_en": "Wireless Beltpack",
               "col2_pt": "GreenGo Wireless Beltpack X",
-              "col2_en": "",
+              "url": "https://greengocom.com/products/wbpx",
               "col3_pt": "7",
-              "col3_en": "",
               "col4_pt": "Beltpack sem fios + headset",
-              "col4_en": "Wireless beltpack with headset",
-              "url": "https://greengocom.com/products/wbpx"
+              "col4_en": "Wireless beltpack with headset"
             }
           ]
         },
         {
-          "type": "subchapter",
-          "title": "6.2. Monição Vídeo <em>Video Relay</em>",
           "blockLabel": "6.2. Monição Vídeo Video Relay"
         },
         {
-          "type": "table",
-          "headers": [
-            {
-              "html": "Tipo <em>Type</em>",
-              "class": ""
-            },
-            {
-              "html": "Qtd. <em>Qty</em>",
-              "class": "col-center"
-            },
-            {
-              "html": "Observações <em>Notes</em>",
-              "class": ""
-            }
-          ],
           "blockLabel": "Tabela — 6.2. Monição Vídeo Video Relay",
           "colunasGuia": "Col 1: Tipo Type | Col 2: Qtd. Qty | Col 3: Observações Notes",
-          "autoRowspanCol1": false,
           "items": [
             {
               "col1_pt": "Câmara Frontal",
               "col1_en": "Front Camera",
               "col2_pt": "1",
-              "col2_en": "",
               "col3_pt": "HD · Fixa no camarote central, controlo na mesa da direção de cena; sinal disponível em monitor em cada piso dos camarins.",
-              "col3_en": "Fixed in central box, operated from stage management desk; signal available on a monitor on each dressing room floor.",
-              "url": ""
+              "col3_en": "Fixed in central box, operated from stage management desk; signal available on a monitor on each dressing room floor."
             },
             {
               "col1_pt": "Câmara CCTV",
               "col1_en": "Camera",
               "col2_pt": "2",
-              "col2_en": "",
               "col3_pt": "Preto e branco",
-              "col3_en": "B&W",
-              "url": ""
+              "col3_en": "B&W"
             }
           ]
         }
-      ],
-      "titleLabel": "6. Comunicações Communications"
+      ]
     },
     {
-      "id": "anexos",
-      "title": "7. ANEXOS <em>ANNEXES</em>",
+      "titleLabel": "7. ANEXOS ANNEXES",
       "blocks": [
         {
-          "type": "paragraph",
-          "html": "Desenhos técnicos, documentação complementar e ficheiros de apoio.<br> <span class=\"en-sub\">Technical drawings, supplementary documentation and supporting files.</span>",
           "blockLabel": "Parágrafo de Texto",
           "pt": "Desenhos técnicos, documentação complementar e ficheiros de apoio.",
           "en": "Technical drawings, supplementary documentation and supporting files."
         },
         {
-          "type": "table",
-          "headers": [
+          "blockLabel": "Tabela — 7. ANEXOS ANNEXES",
+          "cards": [
             {
-              "html": "Documento <em>Document</em>",
-              "class": ""
-            },
-            {
-              "html": "Descrição / Ligação <em>Description / Link</em>",
-              "class": ""
+              "cardLabel": "Nota",
+              "items": [
+                {
+                  "pt": "Nota: Equipamento comum aos auditórios",
+                  "en": "Note: Shared Venue Equipment"
+                }
+              ]
             }
           ],
-          "blockLabel": "Tabela — 7. ANEXOS ANNEXES",
           "colunasGuia": "Col 1: Documento Document | Col 2: Descrição / Ligação Description / Link",
-          "autoRowspanCol1": true,
           "items": [
             {
               "col1_pt": "Documentos Técnicos",
               "col1_en": "Technical Documents",
               "col2_pt": "Desenhos Técnicos Technical drawings (PDF)",
-              "col2_en": "",
               "url": "anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.pdf"
             },
             {
               "col1_pt": "Documentos Técnicos",
               "col1_en": "Technical Documents",
               "col2_pt": "Desenhos Técnicos Technical drawings (DWG)",
-              "col2_en": "",
               "url": "anexos/SLTM_SLMC_TechDrawings__2026_2027_v3.dwg"
             },
             {
               "col1_pt": "Documentos Técnicos",
               "col1_en": "Technical Documents",
               "col2_pt": "Mapa de Varas Fly Bar List (PDF)",
-              "col2_en": "",
               "url": "anexos/SLTM_SLMC_MapaVaras_FlyBarsList_2026_2027_PT_EN_semV15.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "Ayrton Rivale Profile",
-              "col2_en": "",
               "url": "anexos/Rivale_Profile_DMX-V122.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "F&S Light Wash Zoom",
-              "col2_en": "",
               "url": "anexos/LED_wash.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "Leding SuperSolar V.3",
-              "col2_en": "",
               "url": "anexos/Leding-Super-Solar-RGBW-User-Manual.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "ETC ColorSource CYC",
-              "col2_en": "",
               "url": "anexos/ColorSource_CYC_v1.7_v3.1_v4.0_InstallGuide_revG.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "Epson EB-L1755U",
-              "col2_en": "",
               "url": "anexos/UsersGuide_L1755Useries_EN_r120.pdf"
             },
             {
               "col1_pt": "Manuais",
               "col1_en": "Manuals",
               "col2_pt": "Panasonic PT-MZ670",
-              "col2_en": "",
               "url": "anexos/mz670_manual_en.pdf"
             },
             {
@@ -4010,11 +2442,17 @@
               "col2_pt": "Guia do São Luiz",
               "col2_en": "São Luiz Guide",
               "url": "https://guia-saoluiz.my.canva.site/guia"
+            },
+            {
+              "col1_pt": "Manuais",
+              "col1_en": "Manuals",
+              "col2_pt": "Teste",
+              "col2_en": "Teste",
+              "url": "http://www.tres.pt"
             }
           ]
         }
-      ],
-      "titleLabel": "7. ANEXOS ANNEXES"
+      ]
     }
   ]
 }
